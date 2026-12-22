@@ -1,0 +1,5632 @@
+{
+  "app_name": "TAIWAN ESG INTELLIGENCE",
+  "phase": "Phase 3 \u2014 Website MVP",
+  "generated_at": "2026-12-22 22:34",
+  "random_state": 42,
+  "has_year": true,
+  "year_min": 2015,
+  "year_max": 2025,
+  "temporal_train_end": 2022,
+  "shap_available_at_train": true,
+  "initial_pool_n": 23425,
+  "active_sector_n": 21198,
+  "pillars": [
+    "Environment Score",
+    "Social Score",
+    "Governance Score"
+  ],
+  "all_features": [
+    "ROA",
+    "Gross_Margin",
+    "Book_Value_Per_Share",
+    "Sales_Per_Share",
+    "Recurring_EPS",
+    "Dividend_Yield",
+    "Tobins_Q",
+    "Current_Ratio",
+    "Debt_to_Assets",
+    "Debt_to_Equity",
+    "LT_Cap_to_Fixed_Assets",
+    "Total_Asset_Turnover",
+    "Cash_Flow_Adequacy_Ratio",
+    "Log_Total_Assets",
+    "Log_Employees",
+    "Master_PhD_Pct",
+    "Average_Seniority",
+    "Average_Age",
+    "Board_Seats",
+    "Num_Supervisors",
+    "Board_Ownership_Pct",
+    "Main_Shareholders_Pct",
+    "Board_Pledged_Pct",
+    "Dir_Liability_Ins",
+    "Indep_Interlocking"
+  ],
+  "binary_features": [
+    "Dir_Liability_Ins",
+    "Indep_Interlocking"
+  ],
+  "market_overview": {
+    "pillar_summary": {
+      "Environment Score": {
+        "mean": 54.37,
+        "std": 12.66,
+        "p05": 35.75,
+        "p10": 39.92,
+        "p25": 45.27,
+        "median": 52.03,
+        "p75": 62.97,
+        "p90": 72.25,
+        "p95": 78.32,
+        "quantiles": [
+          21.42,
+          30.18,
+          32.75,
+          33.73,
+          35.01,
+          35.75,
+          37.45,
+          38.14,
+          38.74,
+          39.61,
+          39.92,
+          40.35,
+          41.03,
+          41.47,
+          41.8,
+          42.59,
+          43.23,
+          43.42,
+          43.63,
+          43.74,
+          43.86,
+          44.03,
+          44.83,
+          45.21,
+          45.21,
+          45.27,
+          45.39,
+          45.39,
+          45.6,
+          45.94,
+          46.09,
+          46.59,
+          46.91,
+          46.99,
+          47.31,
+          47.62,
+          47.73,
+          48.15,
+          48.58,
+          48.84,
+          49.3,
+          49.85,
+          49.97,
+          50.41,
+          50.78,
+          51.03,
+          51.21,
+          51.4,
+          51.62,
+          51.67,
+          52.03,
+          52.41,
+          52.81,
+          52.99,
+          53.2,
+          53.27,
+          53.79,
+          54.09,
+          54.65,
+          54.87,
+          55.21,
+          55.8,
+          56.29,
+          56.57,
+          57.19,
+          57.73,
+          58.32,
+          58.9,
+          59.39,
+          59.84,
+          60.35,
+          60.84,
+          61.37,
+          61.87,
+          62.37,
+          62.97,
+          63.56,
+          64.16,
+          64.7,
+          65.27,
+          65.75,
+          66.31,
+          66.86,
+          67.48,
+          68.0,
+          68.59,
+          69.19,
+          69.91,
+          70.66,
+          71.44,
+          72.25,
+          73.22,
+          74.43,
+          75.61,
+          76.95,
+          78.32,
+          79.97,
+          81.8,
+          83.65,
+          86.16,
+          92.18
+        ]
+      },
+      "Social Score": {
+        "mean": 54.22,
+        "std": 11.28,
+        "p05": 37.8,
+        "p10": 40.39,
+        "p25": 45.86,
+        "median": 53.11,
+        "p75": 61.76,
+        "p90": 69.73,
+        "p95": 74.54,
+        "quantiles": [
+          23.84,
+          32.38,
+          34.67,
+          36.03,
+          37.04,
+          37.8,
+          38.4,
+          38.95,
+          39.45,
+          39.94,
+          40.39,
+          40.87,
+          41.27,
+          41.68,
+          42.02,
+          42.46,
+          42.77,
+          43.16,
+          43.52,
+          43.88,
+          44.22,
+          44.56,
+          44.9,
+          45.22,
+          45.56,
+          45.86,
+          46.16,
+          46.45,
+          46.78,
+          47.06,
+          47.35,
+          47.61,
+          47.87,
+          48.13,
+          48.42,
+          48.7,
+          49.01,
+          49.29,
+          49.56,
+          49.87,
+          50.16,
+          50.48,
+          50.8,
+          51.08,
+          51.37,
+          51.67,
+          51.97,
+          52.26,
+          52.54,
+          52.84,
+          53.11,
+          53.43,
+          53.74,
+          54.05,
+          54.36,
+          54.65,
+          54.97,
+          55.3,
+          55.61,
+          55.97,
+          56.25,
+          56.55,
+          56.85,
+          57.13,
+          57.49,
+          57.84,
+          58.2,
+          58.56,
+          58.89,
+          59.23,
+          59.66,
+          60.06,
+          60.5,
+          60.94,
+          61.41,
+          61.76,
+          62.15,
+          62.56,
+          62.99,
+          63.45,
+          63.98,
+          64.43,
+          64.92,
+          65.42,
+          65.96,
+          66.51,
+          67.03,
+          67.57,
+          68.21,
+          68.96,
+          69.73,
+          70.58,
+          71.39,
+          72.3,
+          73.34,
+          74.54,
+          75.98,
+          77.66,
+          80.02,
+          82.84,
+          91.45
+        ]
+      },
+      "Governance Score": {
+        "mean": 53.8,
+        "std": 10.58,
+        "p05": 35.98,
+        "p10": 39.85,
+        "p25": 46.6,
+        "median": 54.29,
+        "p75": 61.06,
+        "p90": 67.45,
+        "p95": 71.02,
+        "quantiles": [
+          19.37,
+          27.15,
+          30.8,
+          33.27,
+          34.92,
+          35.98,
+          36.95,
+          37.73,
+          38.5,
+          39.21,
+          39.85,
+          40.44,
+          40.96,
+          41.51,
+          42.01,
+          42.47,
+          42.96,
+          43.38,
+          43.85,
+          44.27,
+          44.68,
+          45.09,
+          45.46,
+          45.85,
+          46.24,
+          46.6,
+          47.03,
+          47.38,
+          47.75,
+          48.12,
+          48.47,
+          48.81,
+          49.13,
+          49.44,
+          49.71,
+          50.02,
+          50.36,
+          50.63,
+          50.97,
+          51.27,
+          51.57,
+          51.84,
+          52.13,
+          52.4,
+          52.65,
+          52.94,
+          53.2,
+          53.49,
+          53.75,
+          54.03,
+          54.29,
+          54.52,
+          54.78,
+          55.05,
+          55.31,
+          55.58,
+          55.83,
+          56.08,
+          56.35,
+          56.61,
+          56.88,
+          57.13,
+          57.39,
+          57.62,
+          57.88,
+          58.15,
+          58.43,
+          58.7,
+          58.99,
+          59.24,
+          59.51,
+          59.78,
+          60.08,
+          60.41,
+          60.73,
+          61.06,
+          61.38,
+          61.69,
+          62.05,
+          62.44,
+          62.8,
+          63.19,
+          63.58,
+          64.0,
+          64.46,
+          64.9,
+          65.37,
+          65.85,
+          66.31,
+          66.87,
+          67.45,
+          68.04,
+          68.69,
+          69.41,
+          70.13,
+          71.02,
+          72.04,
+          73.15,
+          74.41,
+          76.09,
+          84.41
+        ]
+      }
+    },
+    "yearly_trends": [
+      {
+        "year": 2015,
+        "n_firms": 1753,
+        "env_mean": 53.94,
+        "soc_mean": 53.99,
+        "gov_mean": 53.24,
+        "env_median": 51.91,
+        "soc_median": 53.01,
+        "gov_median": 53.57
+      },
+      {
+        "year": 2016,
+        "n_firms": 1774,
+        "env_mean": 53.82,
+        "soc_mean": 54.19,
+        "gov_mean": 53.67,
+        "env_median": 51.7,
+        "soc_median": 53.25,
+        "gov_median": 54.23
+      },
+      {
+        "year": 2017,
+        "n_firms": 1836,
+        "env_mean": 53.97,
+        "soc_mean": 54.13,
+        "gov_mean": 53.55,
+        "env_median": 52.38,
+        "soc_median": 52.98,
+        "gov_median": 54.11
+      },
+      {
+        "year": 2018,
+        "n_firms": 1856,
+        "env_mean": 54.06,
+        "soc_mean": 54.04,
+        "gov_mean": 53.59,
+        "env_median": 52.24,
+        "soc_median": 52.91,
+        "gov_median": 54.08
+      },
+      {
+        "year": 2019,
+        "n_firms": 1893,
+        "env_mean": 54.12,
+        "soc_mean": 54.29,
+        "gov_mean": 53.73,
+        "env_median": 51.62,
+        "soc_median": 52.9,
+        "gov_median": 54.2
+      },
+      {
+        "year": 2020,
+        "n_firms": 1936,
+        "env_mean": 54.0,
+        "soc_mean": 54.17,
+        "gov_mean": 53.63,
+        "env_median": 51.4,
+        "soc_median": 52.64,
+        "gov_median": 54.28
+      },
+      {
+        "year": 2021,
+        "n_firms": 1946,
+        "env_mean": 53.89,
+        "soc_mean": 53.43,
+        "gov_mean": 53.65,
+        "env_median": 50.91,
+        "soc_median": 51.9,
+        "gov_median": 54.56
+      },
+      {
+        "year": 2022,
+        "n_firms": 1982,
+        "env_mean": 54.66,
+        "soc_mean": 53.95,
+        "gov_mean": 54.2,
+        "env_median": 52.39,
+        "soc_median": 52.94,
+        "gov_median": 54.57
+      },
+      {
+        "year": 2023,
+        "n_firms": 2025,
+        "env_mean": 55.04,
+        "soc_mean": 54.44,
+        "gov_mean": 54.19,
+        "env_median": 53.93,
+        "soc_median": 53.6,
+        "gov_median": 54.46
+      },
+      {
+        "year": 2024,
+        "n_firms": 2081,
+        "env_mean": 55.33,
+        "soc_mean": 54.72,
+        "gov_mean": 54.02,
+        "env_median": 55.23,
+        "soc_median": 54.05,
+        "gov_median": 54.33
+      },
+      {
+        "year": 2025,
+        "n_firms": 2116,
+        "env_mean": 54.96,
+        "soc_mean": 54.88,
+        "gov_mean": 54.18,
+        "env_median": 54.39,
+        "soc_median": 54.43,
+        "gov_median": 54.59
+      }
+    ],
+    "sector_counts": {
+      "Traditional Manufacturing & Others": 12589,
+      "Electronic & IT": 6279,
+      "Biotechnology & Healthcare": 1830,
+      "Financial Services": 500
+    }
+  },
+  "industries": {
+    "Traditional Manufacturing & Others": {
+      "bundle_file": "rf_traditional_manufacturing_and_others.joblib",
+      "sample_size": 12589,
+      "n_features": 25,
+      "valid_cols": [
+        "ROA",
+        "Gross_Margin",
+        "Book_Value_Per_Share",
+        "Sales_Per_Share",
+        "Recurring_EPS",
+        "Dividend_Yield",
+        "Tobins_Q",
+        "Current_Ratio",
+        "Debt_to_Assets",
+        "Debt_to_Equity",
+        "LT_Cap_to_Fixed_Assets",
+        "Total_Asset_Turnover",
+        "Cash_Flow_Adequacy_Ratio",
+        "Log_Total_Assets",
+        "Log_Employees",
+        "Master_PhD_Pct",
+        "Average_Seniority",
+        "Average_Age",
+        "Board_Seats",
+        "Num_Supervisors",
+        "Board_Ownership_Pct",
+        "Main_Shareholders_Pct",
+        "Board_Pledged_Pct",
+        "Dir_Liability_Ins",
+        "Indep_Interlocking"
+      ],
+      "excluded_cols": [],
+      "rf_params": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "min_samples_leaf": 3,
+        "random_state": 42
+      },
+      "applicability": {
+        "level": "Broad",
+        "label": "Broad Sector Coverage",
+        "note": "Large sector sample with all 25 lagged indicators active. Still subject to non-causal interpretation and out-of-range caveats."
+      },
+      "feature_stats": {
+        "ROA": {
+          "is_binary": false,
+          "p05": -5.025,
+          "p25": 3.38,
+          "median": 7.73,
+          "p75": 12.9,
+          "p95": 22.41,
+          "min": -19.668,
+          "max": 30.626,
+          "mean": 8.0619
+        },
+        "Gross_Margin": {
+          "is_binary": false,
+          "p05": 1.74,
+          "p25": 12.525,
+          "median": 20.64,
+          "p75": 31.215,
+          "p95": 56.51,
+          "min": -24.319,
+          "max": 83.112,
+          "mean": -16.7969
+        },
+        "Book_Value_Per_Share": {
+          "is_binary": false,
+          "p05": 6.42,
+          "p25": 13.25,
+          "median": 19.16,
+          "p75": 28.92,
+          "p95": 57.005,
+          "min": 1.867,
+          "max": 91.664,
+          "mean": 24.0896
+        },
+        "Sales_Per_Share": {
+          "is_binary": false,
+          "p05": 2.88,
+          "p25": 12.67,
+          "median": 25.33,
+          "p75": 44.475,
+          "p95": 123.48,
+          "min": 0.49,
+          "max": 255.806,
+          "mean": 38.924
+        },
+        "Recurring_EPS": {
+          "is_binary": false,
+          "p05": -2.025,
+          "p25": 0.06,
+          "median": 1.21,
+          "p75": 3.34,
+          "p95": 9.22,
+          "min": -4.86,
+          "max": 17.384,
+          "mean": 2.2025
+        },
+        "Dividend_Yield": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 3.11,
+          "p75": 5.25,
+          "p95": 8.21,
+          "min": 0.0,
+          "max": 11.321,
+          "mean": 3.3039
+        },
+        "Tobins_Q": {
+          "is_binary": false,
+          "p05": 0.53,
+          "p25": 0.76,
+          "median": 0.97,
+          "p75": 1.36,
+          "p95": 2.72,
+          "min": 0.37,
+          "max": 4.75,
+          "mean": 1.217
+        },
+        "Current_Ratio": {
+          "is_binary": false,
+          "p05": 78.71,
+          "p25": 134.885,
+          "median": 180.19,
+          "p75": 268.6,
+          "p95": 656.8,
+          "min": 34.144,
+          "max": 1577.284,
+          "mean": 283.8557
+        },
+        "Debt_to_Assets": {
+          "is_binary": false,
+          "p05": 13.97,
+          "p25": 31.195,
+          "median": 45.08,
+          "p75": 57.34,
+          "p95": 74.745,
+          "min": 6.368,
+          "max": 87.315,
+          "mean": 44.6808
+        },
+        "Debt_to_Equity": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 8.84,
+          "median": 36.01,
+          "p75": 75.29,
+          "p95": 184.505,
+          "min": 0.0,
+          "max": 382.467,
+          "mean": 57.4749
+        },
+        "LT_Cap_to_Fixed_Assets": {
+          "is_binary": false,
+          "p05": 106.575,
+          "p25": 172.685,
+          "median": 267.55,
+          "p75": 511.47,
+          "p95": 9615.02,
+          "min": 68.807,
+          "max": 187124.98,
+          "mean": 12014.1545
+        },
+        "Total_Asset_Turnover": {
+          "is_binary": false,
+          "p05": 0.12,
+          "p25": 0.42,
+          "median": 0.68,
+          "p75": 0.98,
+          "p95": 1.74,
+          "min": 0.02,
+          "max": 3.103,
+          "mean": 0.7785
+        },
+        "Cash_Flow_Adequacy_Ratio": {
+          "is_binary": false,
+          "p05": -129.96,
+          "p25": 30.45,
+          "median": 79.37,
+          "p75": 120.185,
+          "p95": 252.365,
+          "min": -712.791,
+          "max": 711.923,
+          "mean": 73.1514
+        },
+        "Log_Total_Assets": {
+          "is_binary": false,
+          "p05": 13.2037,
+          "p25": 14.3597,
+          "median": 15.2152,
+          "p75": 16.2313,
+          "p95": 18.085,
+          "min": 12.3069,
+          "max": 19.8267,
+          "mean": 15.3677
+        },
+        "Log_Employees": {
+          "is_binary": false,
+          "p05": 3.4657,
+          "p25": 5.0876,
+          "median": 6.073,
+          "p75": 7.1253,
+          "p95": 8.8744,
+          "min": 2.6391,
+          "max": 10.2175,
+          "mean": 6.1332
+        },
+        "Master_PhD_Pct": {
+          "is_binary": false,
+          "p05": 0.3,
+          "p25": 2.0,
+          "median": 4.86,
+          "p75": 10.4,
+          "p95": 25.0,
+          "min": 0.0,
+          "max": 42.265,
+          "mean": 7.6652
+        },
+        "Average_Seniority": {
+          "is_binary": false,
+          "p05": 2.44,
+          "p25": 4.58,
+          "median": 6.5,
+          "p75": 9.1,
+          "p95": 14.35,
+          "min": 1.487,
+          "max": 19.2,
+          "mean": 7.2125
+        },
+        "Average_Age": {
+          "is_binary": false,
+          "p05": 30.8,
+          "p25": 35.265,
+          "median": 38.58,
+          "p75": 41.7,
+          "p95": 46.845,
+          "min": 27.217,
+          "max": 50.9,
+          "mean": 38.6057
+        },
+        "Board_Seats": {
+          "is_binary": false,
+          "p05": 7.0,
+          "p25": 7.0,
+          "median": 9.0,
+          "p75": 10.0,
+          "p95": 12.0,
+          "min": 5.0,
+          "max": 15.0,
+          "mean": 8.8108
+        },
+        "Num_Supervisors": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 2.0,
+          "p95": 3.0,
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.9637
+        },
+        "Board_Ownership_Pct": {
+          "is_binary": false,
+          "p05": 5.785,
+          "p25": 12.92,
+          "median": 21.11,
+          "p75": 34.5,
+          "p95": 58.935,
+          "min": 1.847,
+          "max": 74.674,
+          "mean": 25.289
+        },
+        "Main_Shareholders_Pct": {
+          "is_binary": false,
+          "p05": 7.75,
+          "p25": 15.49,
+          "median": 23.19,
+          "p75": 33.335,
+          "p95": 52.1,
+          "min": 4.55,
+          "max": 66.45,
+          "mean": 25.7573
+        },
+        "Board_Pledged_Pct": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 5.47,
+          "p95": 42.16,
+          "min": 0.0,
+          "max": 77.69,
+          "mean": 7.3953
+        },
+        "Dir_Liability_Ins": {
+          "is_binary": true,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.7992
+        },
+        "Indep_Interlocking": {
+          "is_binary": true,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.7798
+        }
+      },
+      "top25_profile": {
+        "ROA": 10.23,
+        "Gross_Margin": 21.44,
+        "Book_Value_Per_Share": 25.31,
+        "Sales_Per_Share": 37.59,
+        "Recurring_EPS": 2.48,
+        "Dividend_Yield": 4.05,
+        "Tobins_Q": 1.01,
+        "Current_Ratio": 174.49,
+        "Debt_to_Assets": 46.705,
+        "Debt_to_Equity": 34.925,
+        "LT_Cap_to_Fixed_Assets": 257.47,
+        "Total_Asset_Turnover": 0.76,
+        "Cash_Flow_Adequacy_Ratio": 89.98,
+        "Log_Total_Assets": 16.3474,
+        "Log_Employees": 7.0462,
+        "Master_PhD_Pct": 6.915,
+        "Average_Seniority": 7.2,
+        "Average_Age": 38.45,
+        "Board_Seats": 9.0,
+        "Num_Supervisors": 0.0,
+        "Board_Ownership_Pct": 19.175,
+        "Main_Shareholders_Pct": 20.76,
+        "Board_Pledged_Pct": 0.0,
+        "Dir_Liability_Ins": 1,
+        "Indep_Interlocking": 1
+      },
+      "bot25_profile": {
+        "ROA": 4.76,
+        "Gross_Margin": 18.93,
+        "Book_Value_Per_Share": 14.94,
+        "Sales_Per_Share": 16.54,
+        "Recurring_EPS": 0.29,
+        "Dividend_Yield": 0.43,
+        "Tobins_Q": 0.94,
+        "Current_Ratio": 180.22,
+        "Debt_to_Assets": 44.84,
+        "Debt_to_Equity": 36.77,
+        "LT_Cap_to_Fixed_Assets": 291.32,
+        "Total_Asset_Turnover": 0.61,
+        "Cash_Flow_Adequacy_Ratio": 63.3,
+        "Log_Total_Assets": 14.5868,
+        "Log_Employees": 5.4116,
+        "Master_PhD_Pct": 3.67,
+        "Average_Seniority": 6.0,
+        "Average_Age": 39.3,
+        "Board_Seats": 8.0,
+        "Num_Supervisors": 0.0,
+        "Board_Ownership_Pct": 21.82,
+        "Main_Shareholders_Pct": 25.55,
+        "Board_Pledged_Pct": 0.0,
+        "Dir_Liability_Ins": 1,
+        "Indep_Interlocking": 1
+      },
+      "metrics": {
+        "Environment Score": {
+          "r2_train": 0.6729,
+          "r2_test": 0.4852,
+          "overfit_gap": 0.1876,
+          "rmse_test": 9.127,
+          "mae_test": 7.183,
+          "mape_test": 14.42,
+          "resid_p10": -11.34,
+          "resid_p90": 11.37,
+          "n_train": 10071,
+          "n_test": 2518
+        },
+        "Social Score": {
+          "r2_train": 0.7181,
+          "r2_test": 0.5655,
+          "overfit_gap": 0.1525,
+          "rmse_test": 7.681,
+          "mae_test": 6.159,
+          "mape_test": 12.01,
+          "resid_p10": -9.44,
+          "resid_p90": 10.21,
+          "n_train": 10071,
+          "n_test": 2518
+        },
+        "Governance Score": {
+          "r2_train": 0.5739,
+          "r2_test": 0.3678,
+          "overfit_gap": 0.2061,
+          "rmse_test": 8.602,
+          "mae_test": 6.894,
+          "mape_test": 14.35,
+          "resid_p10": -11.82,
+          "resid_p90": 10.7,
+          "n_train": 10071,
+          "n_test": 2518
+        }
+      },
+      "temporal_metrics": {
+        "Environment Score": {
+          "r2_test": 0.3976,
+          "rmse_test": 11.471,
+          "mae_test": 9.419,
+          "n_train": 8896,
+          "n_test": 3693
+        },
+        "Social Score": {
+          "r2_test": 0.4152,
+          "rmse_test": 9.68,
+          "mae_test": 7.883,
+          "n_train": 8896,
+          "n_test": 3693
+        },
+        "Governance Score": {
+          "r2_test": 0.2819,
+          "rmse_test": 8.364,
+          "mae_test": 6.644,
+          "n_train": 8896,
+          "n_test": 3693
+        }
+      },
+      "pillar_benchmarks": {
+        "Environment Score": {
+          "mean": 54.36,
+          "std": 12.57,
+          "p05": 35.75,
+          "p10": 39.92,
+          "p25": 45.39,
+          "median": 52.26,
+          "p75": 63.3,
+          "p90": 71.98,
+          "p95": 77.71,
+          "quantiles": [
+            21.42,
+            30.05,
+            32.72,
+            33.74,
+            34.91,
+            35.75,
+            37.45,
+            38.14,
+            38.39,
+            39.43,
+            39.92,
+            40.36,
+            41.12,
+            41.47,
+            41.8,
+            42.45,
+            43.08,
+            43.28,
+            43.63,
+            43.74,
+            43.87,
+            44.1,
+            44.83,
+            45.21,
+            45.27,
+            45.39,
+            45.44,
+            45.86,
+            45.97,
+            46.49,
+            46.7,
+            46.92,
+            47.08,
+            47.28,
+            47.6,
+            47.7,
+            47.75,
+            48.12,
+            48.53,
+            48.75,
+            48.89,
+            49.66,
+            49.9,
+            50.41,
+            50.91,
+            51.21,
+            51.4,
+            51.56,
+            51.66,
+            51.88,
+            52.26,
+            52.6,
+            52.85,
+            53.13,
+            53.2,
+            53.54,
+            53.9,
+            54.48,
+            54.75,
+            55.05,
+            55.39,
+            55.88,
+            56.28,
+            56.51,
+            57.06,
+            57.59,
+            58.13,
+            58.73,
+            59.21,
+            59.72,
+            60.32,
+            60.87,
+            61.48,
+            62.06,
+            62.55,
+            63.3,
+            63.76,
+            64.34,
+            64.89,
+            65.41,
+            65.85,
+            66.36,
+            66.87,
+            67.46,
+            67.98,
+            68.55,
+            69.08,
+            69.78,
+            70.46,
+            71.12,
+            71.98,
+            72.82,
+            73.95,
+            75.15,
+            76.25,
+            77.71,
+            79.43,
+            81.43,
+            83.26,
+            85.73,
+            92.18
+          ]
+        },
+        "Social Score": {
+          "mean": 54.0,
+          "std": 11.58,
+          "p05": 37.19,
+          "p10": 39.56,
+          "p25": 45.12,
+          "median": 52.93,
+          "p75": 62.15,
+          "p90": 70.03,
+          "p95": 74.52,
+          "quantiles": [
+            23.84,
+            32.18,
+            34.19,
+            35.48,
+            36.43,
+            37.19,
+            37.79,
+            38.22,
+            38.72,
+            39.15,
+            39.56,
+            40.0,
+            40.39,
+            40.87,
+            41.21,
+            41.59,
+            41.9,
+            42.34,
+            42.65,
+            42.99,
+            43.4,
+            43.71,
+            44.07,
+            44.41,
+            44.77,
+            45.12,
+            45.51,
+            45.82,
+            46.12,
+            46.45,
+            46.79,
+            47.09,
+            47.41,
+            47.66,
+            47.96,
+            48.26,
+            48.57,
+            48.85,
+            49.14,
+            49.42,
+            49.72,
+            50.02,
+            50.4,
+            50.72,
+            51.04,
+            51.33,
+            51.65,
+            51.99,
+            52.3,
+            52.59,
+            52.93,
+            53.29,
+            53.6,
+            53.95,
+            54.26,
+            54.63,
+            54.96,
+            55.3,
+            55.66,
+            56.05,
+            56.37,
+            56.72,
+            57.05,
+            57.41,
+            57.75,
+            58.17,
+            58.53,
+            58.85,
+            59.19,
+            59.58,
+            60.02,
+            60.46,
+            60.9,
+            61.37,
+            61.77,
+            62.15,
+            62.56,
+            62.99,
+            63.44,
+            63.95,
+            64.43,
+            64.93,
+            65.41,
+            65.92,
+            66.43,
+            66.91,
+            67.41,
+            68.0,
+            68.6,
+            69.23,
+            70.03,
+            70.77,
+            71.54,
+            72.43,
+            73.42,
+            74.52,
+            75.75,
+            77.27,
+            79.2,
+            82.06,
+            88.66
+          ]
+        },
+        "Governance Score": {
+          "mean": 53.51,
+          "std": 10.58,
+          "p05": 35.6,
+          "p10": 39.55,
+          "p25": 46.41,
+          "median": 54.03,
+          "p75": 60.78,
+          "p90": 67.02,
+          "p95": 70.6,
+          "quantiles": [
+            19.65,
+            26.81,
+            30.27,
+            32.55,
+            34.5,
+            35.6,
+            36.54,
+            37.35,
+            38.11,
+            38.87,
+            39.55,
+            40.13,
+            40.68,
+            41.28,
+            41.77,
+            42.33,
+            42.79,
+            43.29,
+            43.66,
+            44.09,
+            44.51,
+            44.88,
+            45.32,
+            45.69,
+            46.07,
+            46.41,
+            46.81,
+            47.21,
+            47.54,
+            47.92,
+            48.26,
+            48.63,
+            48.95,
+            49.24,
+            49.52,
+            49.8,
+            50.06,
+            50.39,
+            50.64,
+            50.95,
+            51.23,
+            51.56,
+            51.83,
+            52.09,
+            52.37,
+            52.64,
+            52.92,
+            53.17,
+            53.46,
+            53.74,
+            54.03,
+            54.28,
+            54.54,
+            54.8,
+            55.03,
+            55.28,
+            55.55,
+            55.82,
+            56.08,
+            56.35,
+            56.58,
+            56.83,
+            57.1,
+            57.34,
+            57.57,
+            57.85,
+            58.1,
+            58.4,
+            58.71,
+            59.0,
+            59.23,
+            59.5,
+            59.8,
+            60.09,
+            60.43,
+            60.78,
+            61.14,
+            61.45,
+            61.78,
+            62.16,
+            62.55,
+            62.92,
+            63.26,
+            63.65,
+            64.06,
+            64.55,
+            65.0,
+            65.48,
+            65.95,
+            66.45,
+            67.02,
+            67.59,
+            68.26,
+            68.95,
+            69.7,
+            70.6,
+            71.6,
+            72.8,
+            74.12,
+            75.89,
+            81.54
+          ]
+        }
+      },
+      "global_shap": {
+        "Environment Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 400,
+          "drivers": [
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 3.9341,
+              "direction_corr": 0.905
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 1.4864,
+              "direction_corr": 0.832
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 1.385,
+              "direction_corr": 0.736
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 0.7536,
+              "direction_corr": 0.635
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.6431,
+              "direction_corr": 0.528
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.4719,
+              "direction_corr": -0.86
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.3187,
+              "direction_corr": 0.69
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.2684,
+              "direction_corr": 0.662
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.2517,
+              "direction_corr": 0.214
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.2212,
+              "direction_corr": -0.438
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.2119,
+              "direction_corr": -0.176
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.2024,
+              "direction_corr": -0.751
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.1869,
+              "direction_corr": 0.347
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.1763,
+              "direction_corr": 0.162
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.157,
+              "direction_corr": 0.766
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1556,
+              "direction_corr": -0.554
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.1461,
+              "direction_corr": 0.783
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.1459,
+              "direction_corr": 0.669
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.1439,
+              "direction_corr": 0.737
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.1429,
+              "direction_corr": 0.042
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.1423,
+              "direction_corr": -0.449
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.14,
+              "direction_corr": 0.014
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.1006,
+              "direction_corr": 0.711
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.0537,
+              "direction_corr": 0.664
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0092,
+              "direction_corr": 0.031
+            }
+          ]
+        },
+        "Social Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 400,
+          "drivers": [
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 3.6823,
+              "direction_corr": 0.94
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 2.5907,
+              "direction_corr": 0.773
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 1.3497,
+              "direction_corr": 0.851
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 1.0228,
+              "direction_corr": 0.737
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.6678,
+              "direction_corr": 0.794
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.3025,
+              "direction_corr": 0.835
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.2226,
+              "direction_corr": 0.794
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.2137,
+              "direction_corr": 0.833
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.2094,
+              "direction_corr": -0.725
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.2088,
+              "direction_corr": -0.346
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.1654,
+              "direction_corr": 0.045
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 0.1619,
+              "direction_corr": 0.639
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1497,
+              "direction_corr": 0.233
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.1402,
+              "direction_corr": 0.588
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.1378,
+              "direction_corr": 0.42
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.1346,
+              "direction_corr": -0.607
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.1275,
+              "direction_corr": 0.752
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.1248,
+              "direction_corr": -0.647
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.1245,
+              "direction_corr": 0.591
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.1224,
+              "direction_corr": -0.232
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.0904,
+              "direction_corr": 0.637
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.0832,
+              "direction_corr": -0.409
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.0756,
+              "direction_corr": -0.099
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.0539,
+              "direction_corr": 0.725
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.018,
+              "direction_corr": 0.387
+            }
+          ]
+        },
+        "Governance Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 400,
+          "drivers": [
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 1.4561,
+              "direction_corr": -0.89
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 1.2752,
+              "direction_corr": 0.721
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 1.0468,
+              "direction_corr": 0.785
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 1.0148,
+              "direction_corr": 0.918
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 0.6699,
+              "direction_corr": 0.787
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.5373,
+              "direction_corr": 0.354
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.4336,
+              "direction_corr": 0.66
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.4042,
+              "direction_corr": 0.887
+            },
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 0.3857,
+              "direction_corr": 0.773
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.3329,
+              "direction_corr": 0.725
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.2652,
+              "direction_corr": 0.891
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.2337,
+              "direction_corr": 0.7
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.2297,
+              "direction_corr": 0.58
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.1685,
+              "direction_corr": 0.129
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.1558,
+              "direction_corr": 0.122
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 0.1386,
+              "direction_corr": 0.485
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.1314,
+              "direction_corr": 0.705
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.1155,
+              "direction_corr": 0.655
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1088,
+              "direction_corr": -0.15
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.0893,
+              "direction_corr": -0.373
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.0879,
+              "direction_corr": -0.182
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.069,
+              "direction_corr": -0.4
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.066,
+              "direction_corr": 0.387
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.0502,
+              "direction_corr": -0.057
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0102,
+              "direction_corr": 0.28
+            }
+          ]
+        }
+      },
+      "yearly_trends": [
+        {
+          "year": 2015,
+          "n_firms": 1042,
+          "env_mean": 54.02,
+          "soc_mean": 53.85,
+          "gov_mean": 53.07,
+          "env_median": 52.36,
+          "soc_median": 52.5,
+          "gov_median": 53.3
+        },
+        {
+          "year": 2016,
+          "n_firms": 1060,
+          "env_mean": 53.85,
+          "soc_mean": 54.13,
+          "gov_mean": 53.63,
+          "env_median": 51.7,
+          "soc_median": 53.14,
+          "gov_median": 54.17
+        },
+        {
+          "year": 2017,
+          "n_firms": 1088,
+          "env_mean": 54.0,
+          "soc_mean": 53.94,
+          "gov_mean": 53.45,
+          "env_median": 52.38,
+          "soc_median": 52.72,
+          "gov_median": 54.22
+        },
+        {
+          "year": 2018,
+          "n_firms": 1108,
+          "env_mean": 54.06,
+          "soc_mean": 53.92,
+          "gov_mean": 53.25,
+          "env_median": 52.24,
+          "soc_median": 52.68,
+          "gov_median": 53.76
+        },
+        {
+          "year": 2019,
+          "n_firms": 1123,
+          "env_mean": 54.23,
+          "soc_mean": 54.28,
+          "gov_mean": 53.49,
+          "env_median": 51.62,
+          "soc_median": 52.91,
+          "gov_median": 54.19
+        },
+        {
+          "year": 2020,
+          "n_firms": 1147,
+          "env_mean": 54.06,
+          "soc_mean": 54.04,
+          "gov_mean": 53.41,
+          "env_median": 51.4,
+          "soc_median": 52.42,
+          "gov_median": 54.0
+        },
+        {
+          "year": 2021,
+          "n_firms": 1147,
+          "env_mean": 53.95,
+          "soc_mean": 53.24,
+          "gov_mean": 53.48,
+          "env_median": 50.91,
+          "soc_median": 51.7,
+          "gov_median": 54.49
+        },
+        {
+          "year": 2022,
+          "n_firms": 1181,
+          "env_mean": 54.62,
+          "soc_mean": 53.73,
+          "gov_mean": 53.69,
+          "env_median": 52.41,
+          "soc_median": 52.78,
+          "gov_median": 53.98
+        },
+        {
+          "year": 2023,
+          "n_firms": 1200,
+          "env_mean": 54.8,
+          "soc_mean": 54.18,
+          "gov_mean": 53.66,
+          "env_median": 53.7,
+          "soc_median": 53.58,
+          "gov_median": 54.03
+        },
+        {
+          "year": 2024,
+          "n_firms": 1235,
+          "env_mean": 55.4,
+          "soc_mean": 54.4,
+          "gov_mean": 53.61,
+          "env_median": 55.45,
+          "soc_median": 53.91,
+          "gov_median": 54.15
+        },
+        {
+          "year": 2025,
+          "n_firms": 1258,
+          "env_mean": 54.73,
+          "soc_mean": 54.28,
+          "gov_mean": 53.8,
+          "env_median": 54.44,
+          "soc_median": 53.91,
+          "gov_median": 54.29
+        }
+      ],
+      "high_corr_pairs": [
+        {
+          "feat_a": "Book_Value_Per_Share",
+          "feat_b": "Recurring_EPS",
+          "abs_corr": 0.69
+        },
+        {
+          "feat_a": "ROA",
+          "feat_b": "Recurring_EPS",
+          "abs_corr": 0.68
+        },
+        {
+          "feat_a": "Sales_Per_Share",
+          "feat_b": "Total_Asset_Turnover",
+          "abs_corr": 0.67
+        },
+        {
+          "feat_a": "Log_Total_Assets",
+          "feat_b": "Log_Employees",
+          "abs_corr": 0.65
+        }
+      ]
+    },
+    "Electronic & IT": {
+      "bundle_file": "rf_electronic_and_it.joblib",
+      "sample_size": 6279,
+      "n_features": 25,
+      "valid_cols": [
+        "ROA",
+        "Gross_Margin",
+        "Book_Value_Per_Share",
+        "Sales_Per_Share",
+        "Recurring_EPS",
+        "Dividend_Yield",
+        "Tobins_Q",
+        "Current_Ratio",
+        "Debt_to_Assets",
+        "Debt_to_Equity",
+        "LT_Cap_to_Fixed_Assets",
+        "Total_Asset_Turnover",
+        "Cash_Flow_Adequacy_Ratio",
+        "Log_Total_Assets",
+        "Log_Employees",
+        "Master_PhD_Pct",
+        "Average_Seniority",
+        "Average_Age",
+        "Board_Seats",
+        "Num_Supervisors",
+        "Board_Ownership_Pct",
+        "Main_Shareholders_Pct",
+        "Board_Pledged_Pct",
+        "Dir_Liability_Ins",
+        "Indep_Interlocking"
+      ],
+      "excluded_cols": [],
+      "rf_params": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "min_samples_leaf": 3,
+        "random_state": 42
+      },
+      "applicability": {
+        "level": "Broad",
+        "label": "Broad Sector Coverage",
+        "note": "Large sector sample with all 25 lagged indicators active. Still subject to non-causal interpretation and out-of-range caveats."
+      },
+      "feature_stats": {
+        "ROA": {
+          "is_binary": false,
+          "p05": -7.44,
+          "p25": 3.47,
+          "median": 8.62,
+          "p75": 14.845,
+          "p95": 25.484,
+          "min": -22.6272,
+          "max": 36.6024,
+          "mean": 11.3442
+        },
+        "Gross_Margin": {
+          "is_binary": false,
+          "p05": 1.214,
+          "p25": 14.025,
+          "median": 24.12,
+          "p75": 35.71,
+          "p95": 57.258,
+          "min": -38.7766,
+          "max": 88.5264,
+          "mean": 24.6398
+        },
+        "Book_Value_Per_Share": {
+          "is_binary": false,
+          "p05": 5.62,
+          "p25": 12.905,
+          "median": 20.15,
+          "p75": 33.075,
+          "p95": 74.371,
+          "min": 0.8244,
+          "max": 195.6896,
+          "mean": 27.9015
+        },
+        "Sales_Per_Share": {
+          "is_binary": false,
+          "p05": 3.581,
+          "p25": 12.655,
+          "median": 25.33,
+          "p75": 49.01,
+          "p95": 143.026,
+          "min": 0.7532,
+          "max": 375.2994,
+          "mean": 46.3201
+        },
+        "Recurring_EPS": {
+          "is_binary": false,
+          "p05": -2.249,
+          "p25": -0.11,
+          "median": 1.37,
+          "p75": 3.88,
+          "p95": 13.64,
+          "min": -5.2478,
+          "max": 35.5448,
+          "mean": 3.4982
+        },
+        "Dividend_Yield": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 2.65,
+          "p75": 5.19,
+          "p95": 8.057,
+          "min": 0.0,
+          "max": 10.3712,
+          "mean": 3.0627
+        },
+        "Tobins_Q": {
+          "is_binary": false,
+          "p05": 0.51,
+          "p25": 0.76,
+          "median": 1.08,
+          "p75": 1.66,
+          "p95": 3.719,
+          "min": 0.4,
+          "max": 8.7936,
+          "mean": 1.5568
+        },
+        "Current_Ratio": {
+          "is_binary": false,
+          "p05": 95.74,
+          "p25": 160.005,
+          "median": 223.99,
+          "p75": 348.09,
+          "p95": 767.218,
+          "min": 53.615,
+          "max": 1518.926,
+          "mean": 313.7418
+        },
+        "Debt_to_Assets": {
+          "is_binary": false,
+          "p05": 11.101,
+          "p25": 24.35,
+          "median": 37.17,
+          "p75": 51.08,
+          "p95": 68.918,
+          "min": 5.8644,
+          "max": 87.0656,
+          "mean": 41.5062
+        },
+        "Debt_to_Equity": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.46,
+          "median": 16.57,
+          "p75": 47.11,
+          "p95": 123.673,
+          "min": 0.0,
+          "max": 336.4224,
+          "mean": 40.8124
+        },
+        "LT_Cap_to_Fixed_Assets": {
+          "is_binary": false,
+          "p05": 122.684,
+          "p25": 201.34,
+          "median": 350.3,
+          "p75": 719.22,
+          "p95": 5383.047,
+          "min": 73.2372,
+          "max": 39515.0998,
+          "mean": 3903.0343
+        },
+        "Total_Asset_Turnover": {
+          "is_binary": false,
+          "p05": 0.23,
+          "p25": 0.5,
+          "median": 0.72,
+          "p75": 1.02,
+          "p95": 1.67,
+          "min": 0.07,
+          "max": 2.5478,
+          "mean": 0.8133
+        },
+        "Cash_Flow_Adequacy_Ratio": {
+          "is_binary": false,
+          "p05": -203.432,
+          "p25": 37.66,
+          "median": 86.44,
+          "p75": 127.445,
+          "p95": 252.043,
+          "min": -1767.2424,
+          "max": 765.5142,
+          "mean": 11.994
+        },
+        "Log_Total_Assets": {
+          "is_binary": false,
+          "p05": 12.9353,
+          "p25": 14.0686,
+          "median": 14.9622,
+          "p75": 15.9789,
+          "p95": 18.216,
+          "min": 12.099,
+          "max": 19.9788,
+          "mean": 15.1539
+        },
+        "Log_Employees": {
+          "is_binary": false,
+          "p05": 3.7377,
+          "p25": 5.037,
+          "median": 5.9428,
+          "p75": 7.0295,
+          "p95": 8.913,
+          "min": 2.7726,
+          "max": 10.8359,
+          "mean": 6.1106
+        },
+        "Master_PhD_Pct": {
+          "is_binary": false,
+          "p05": 1.061,
+          "p25": 5.285,
+          "median": 11.9,
+          "p75": 26.0,
+          "p95": 53.185,
+          "min": 0.23,
+          "max": 69.4156,
+          "mean": 17.8796
+        },
+        "Average_Seniority": {
+          "is_binary": false,
+          "p05": 2.671,
+          "p25": 4.61,
+          "median": 6.35,
+          "p75": 8.565,
+          "p95": 12.32,
+          "min": 1.75,
+          "max": 16.078,
+          "mean": 6.7928
+        },
+        "Average_Age": {
+          "is_binary": false,
+          "p05": 30.5,
+          "p25": 35.08,
+          "median": 37.86,
+          "p75": 40.45,
+          "p95": 45.2,
+          "min": 27.5922,
+          "max": 49.3912,
+          "mean": 37.8402
+        },
+        "Board_Seats": {
+          "is_binary": false,
+          "p05": 7.0,
+          "p25": 7.0,
+          "median": 8.0,
+          "p75": 9.0,
+          "p95": 11.0,
+          "min": 5.0,
+          "max": 13.78,
+          "mean": 8.4119
+        },
+        "Num_Supervisors": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 2.0,
+          "p95": 3.0,
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.8903
+        },
+        "Board_Ownership_Pct": {
+          "is_binary": false,
+          "p05": 4.204,
+          "p25": 10.37,
+          "median": 18.33,
+          "p75": 30.705,
+          "p95": 56.927,
+          "min": 1.4622,
+          "max": 69.3528,
+          "mean": 22.6996
+        },
+        "Main_Shareholders_Pct": {
+          "is_binary": false,
+          "p05": 6.261,
+          "p25": 12.895,
+          "median": 19.33,
+          "p75": 27.4,
+          "p95": 45.245,
+          "min": 3.6822,
+          "max": 60.72,
+          "mean": 21.4504
+        },
+        "Board_Pledged_Pct": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 38.746,
+          "min": 0.0,
+          "max": 68.622,
+          "mean": 5.7827
+        },
+        "Dir_Liability_Ins": {
+          "is_binary": true,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.8336
+        },
+        "Indep_Interlocking": {
+          "is_binary": true,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.835
+        }
+      },
+      "top25_profile": {
+        "ROA": 12.35,
+        "Gross_Margin": 26.405,
+        "Book_Value_Per_Share": 30.9,
+        "Sales_Per_Share": 46.52,
+        "Recurring_EPS": 3.665,
+        "Dividend_Yield": 4.285,
+        "Tobins_Q": 1.15,
+        "Current_Ratio": 204.705,
+        "Debt_to_Assets": 41.03,
+        "Debt_to_Equity": 17.955,
+        "LT_Cap_to_Fixed_Assets": 325.0,
+        "Total_Asset_Turnover": 0.825,
+        "Cash_Flow_Adequacy_Ratio": 95.855,
+        "Log_Total_Assets": 16.2646,
+        "Log_Employees": 7.1025,
+        "Master_PhD_Pct": 16.25,
+        "Average_Seniority": 6.415,
+        "Average_Age": 37.0,
+        "Board_Seats": 9.0,
+        "Num_Supervisors": 0.0,
+        "Board_Ownership_Pct": 14.675,
+        "Main_Shareholders_Pct": 18.005,
+        "Board_Pledged_Pct": 0.0,
+        "Dir_Liability_Ins": 1,
+        "Indep_Interlocking": 1
+      },
+      "bot25_profile": {
+        "ROA": 4.735,
+        "Gross_Margin": 21.905,
+        "Book_Value_Per_Share": 13.58,
+        "Sales_Per_Share": 14.36,
+        "Recurring_EPS": 0.13,
+        "Dividend_Yield": 0.0,
+        "Tobins_Q": 1.06,
+        "Current_Ratio": 217.75,
+        "Debt_to_Assets": 38.92,
+        "Debt_to_Equity": 21.98,
+        "LT_Cap_to_Fixed_Assets": 354.085,
+        "Total_Asset_Turnover": 0.605,
+        "Cash_Flow_Adequacy_Ratio": 58.87,
+        "Log_Total_Assets": 14.1682,
+        "Log_Employees": 5.1417,
+        "Master_PhD_Pct": 10.285,
+        "Average_Seniority": 6.34,
+        "Average_Age": 38.84,
+        "Board_Seats": 8.0,
+        "Num_Supervisors": 0.0,
+        "Board_Ownership_Pct": 21.015,
+        "Main_Shareholders_Pct": 21.485,
+        "Board_Pledged_Pct": 0.0,
+        "Dir_Liability_Ins": 1,
+        "Indep_Interlocking": 1
+      },
+      "metrics": {
+        "Environment Score": {
+          "r2_train": 0.7891,
+          "r2_test": 0.5619,
+          "overfit_gap": 0.2272,
+          "rmse_test": 8.335,
+          "mae_test": 6.464,
+          "mape_test": 12.83,
+          "resid_p10": -10.55,
+          "resid_p90": 9.93,
+          "n_train": 5023,
+          "n_test": 1256
+        },
+        "Social Score": {
+          "r2_train": 0.8115,
+          "r2_test": 0.6122,
+          "overfit_gap": 0.1993,
+          "rmse_test": 6.538,
+          "mae_test": 5.015,
+          "mape_test": 9.64,
+          "resid_p10": -8.26,
+          "resid_p90": 8.3,
+          "n_train": 5023,
+          "n_test": 1256
+        },
+        "Governance Score": {
+          "r2_train": 0.69,
+          "r2_test": 0.4135,
+          "overfit_gap": 0.2765,
+          "rmse_test": 8.152,
+          "mae_test": 6.524,
+          "mape_test": 13.39,
+          "resid_p10": -11.05,
+          "resid_p90": 10.17,
+          "n_train": 5023,
+          "n_test": 1256
+        }
+      },
+      "temporal_metrics": {
+        "Environment Score": {
+          "r2_test": 0.4804,
+          "rmse_test": 11.36,
+          "mae_test": 9.337,
+          "n_train": 4490,
+          "n_test": 1789
+        },
+        "Social Score": {
+          "r2_test": 0.5082,
+          "rmse_test": 9.035,
+          "mae_test": 7.462,
+          "n_train": 4490,
+          "n_test": 1789
+        },
+        "Governance Score": {
+          "r2_test": 0.3544,
+          "rmse_test": 8.255,
+          "mae_test": 6.52,
+          "n_train": 4490,
+          "n_test": 1789
+        }
+      },
+      "pillar_benchmarks": {
+        "Environment Score": {
+          "mean": 53.91,
+          "std": 12.79,
+          "p05": 35.75,
+          "p10": 39.92,
+          "p25": 45.21,
+          "median": 52.35,
+          "p75": 61.91,
+          "p90": 72.09,
+          "p95": 78.91,
+          "quantiles": [
+            21.48,
+            29.74,
+            32.65,
+            33.19,
+            34.0,
+            35.75,
+            35.75,
+            37.87,
+            38.37,
+            39.66,
+            39.92,
+            40.12,
+            40.51,
+            41.47,
+            41.8,
+            42.49,
+            43.23,
+            43.63,
+            43.63,
+            43.63,
+            43.74,
+            43.86,
+            43.86,
+            44.2,
+            44.83,
+            45.21,
+            45.21,
+            45.21,
+            45.27,
+            45.27,
+            45.27,
+            45.39,
+            45.39,
+            45.39,
+            45.94,
+            45.94,
+            45.94,
+            46.47,
+            46.91,
+            46.99,
+            47.6,
+            48.15,
+            48.79,
+            49.52,
+            50.2,
+            50.87,
+            51.4,
+            51.4,
+            51.62,
+            51.72,
+            52.35,
+            52.76,
+            52.99,
+            53.08,
+            53.13,
+            53.21,
+            53.38,
+            53.79,
+            53.83,
+            54.35,
+            54.75,
+            55.18,
+            55.75,
+            56.35,
+            56.77,
+            57.3,
+            57.89,
+            58.43,
+            58.9,
+            59.4,
+            59.83,
+            60.19,
+            60.57,
+            60.94,
+            61.4,
+            61.91,
+            62.42,
+            63.04,
+            63.7,
+            64.41,
+            65.1,
+            65.7,
+            66.42,
+            67.02,
+            67.73,
+            68.22,
+            68.91,
+            69.62,
+            70.31,
+            71.1,
+            72.09,
+            73.0,
+            74.29,
+            75.74,
+            77.43,
+            78.91,
+            80.37,
+            82.26,
+            83.78,
+            86.36,
+            92.04
+          ]
+        },
+        "Social Score": {
+          "mean": 54.08,
+          "std": 10.86,
+          "p05": 38.79,
+          "p10": 41.44,
+          "p25": 46.2,
+          "median": 52.78,
+          "p75": 60.66,
+          "p90": 68.61,
+          "p95": 74.37,
+          "quantiles": [
+            27.19,
+            32.63,
+            35.49,
+            36.96,
+            37.84,
+            38.79,
+            39.46,
+            39.95,
+            40.54,
+            40.98,
+            41.44,
+            41.84,
+            42.28,
+            42.6,
+            42.96,
+            43.28,
+            43.57,
+            43.89,
+            44.19,
+            44.42,
+            44.77,
+            45.04,
+            45.36,
+            45.67,
+            45.91,
+            46.2,
+            46.43,
+            46.78,
+            47.06,
+            47.29,
+            47.6,
+            47.84,
+            48.11,
+            48.4,
+            48.71,
+            49.04,
+            49.29,
+            49.54,
+            49.82,
+            50.09,
+            50.3,
+            50.57,
+            50.83,
+            51.1,
+            51.36,
+            51.61,
+            51.85,
+            52.05,
+            52.29,
+            52.53,
+            52.78,
+            52.96,
+            53.21,
+            53.56,
+            53.84,
+            54.12,
+            54.39,
+            54.65,
+            54.99,
+            55.31,
+            55.55,
+            55.86,
+            56.12,
+            56.36,
+            56.63,
+            56.93,
+            57.19,
+            57.51,
+            57.84,
+            58.13,
+            58.5,
+            58.86,
+            59.24,
+            59.73,
+            60.16,
+            60.66,
+            61.14,
+            61.58,
+            61.95,
+            62.4,
+            62.79,
+            63.33,
+            63.98,
+            64.41,
+            64.88,
+            65.38,
+            65.97,
+            66.58,
+            67.16,
+            67.8,
+            68.61,
+            69.44,
+            70.66,
+            71.72,
+            72.88,
+            74.37,
+            76.42,
+            78.83,
+            81.23,
+            83.89,
+            91.45
+          ]
+        },
+        "Governance Score": {
+          "mean": 53.88,
+          "std": 10.8,
+          "p05": 35.98,
+          "p10": 39.65,
+          "p25": 46.3,
+          "median": 54.3,
+          "p75": 61.26,
+          "p90": 67.94,
+          "p95": 71.69,
+          "quantiles": [
+            19.37,
+            27.27,
+            31.34,
+            33.52,
+            34.99,
+            35.98,
+            36.96,
+            37.63,
+            38.24,
+            38.91,
+            39.65,
+            40.27,
+            40.84,
+            41.29,
+            41.69,
+            42.16,
+            42.57,
+            43.05,
+            43.42,
+            43.91,
+            44.31,
+            44.75,
+            45.19,
+            45.51,
+            45.99,
+            46.3,
+            46.68,
+            47.12,
+            47.46,
+            47.85,
+            48.22,
+            48.57,
+            48.86,
+            49.26,
+            49.57,
+            49.88,
+            50.23,
+            50.58,
+            50.98,
+            51.29,
+            51.57,
+            51.82,
+            52.13,
+            52.39,
+            52.65,
+            52.94,
+            53.23,
+            53.52,
+            53.79,
+            54.06,
+            54.3,
+            54.53,
+            54.81,
+            55.16,
+            55.39,
+            55.68,
+            55.9,
+            56.15,
+            56.46,
+            56.78,
+            57.07,
+            57.32,
+            57.6,
+            57.86,
+            58.11,
+            58.39,
+            58.62,
+            58.92,
+            59.21,
+            59.45,
+            59.73,
+            60.03,
+            60.36,
+            60.69,
+            60.97,
+            61.26,
+            61.59,
+            61.88,
+            62.24,
+            62.65,
+            63.02,
+            63.46,
+            63.91,
+            64.31,
+            64.76,
+            65.2,
+            65.76,
+            66.24,
+            66.82,
+            67.36,
+            67.94,
+            68.6,
+            69.32,
+            70.01,
+            70.82,
+            71.69,
+            72.83,
+            73.84,
+            75.13,
+            76.56,
+            84.41
+          ]
+        }
+      },
+      "global_shap": {
+        "Environment Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 400,
+          "drivers": [
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 5.7231,
+              "direction_corr": 0.957
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 1.428,
+              "direction_corr": 0.816
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 0.7056,
+              "direction_corr": 0.656
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 0.6427,
+              "direction_corr": 0.681
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.4457,
+              "direction_corr": -0.807
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.3675,
+              "direction_corr": 0.532
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.3343,
+              "direction_corr": 0.291
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.3255,
+              "direction_corr": 0.794
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.2417,
+              "direction_corr": -0.229
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.237,
+              "direction_corr": 0.573
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.1893,
+              "direction_corr": 0.285
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.1801,
+              "direction_corr": 0.207
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1644,
+              "direction_corr": 0.524
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.1521,
+              "direction_corr": 0.82
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.1501,
+              "direction_corr": 0.602
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.1382,
+              "direction_corr": -0.079
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.1318,
+              "direction_corr": -0.249
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.1297,
+              "direction_corr": 0.645
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.1281,
+              "direction_corr": 0.624
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.1104,
+              "direction_corr": 0.001
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.0943,
+              "direction_corr": -0.272
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.0924,
+              "direction_corr": 0.712
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.0866,
+              "direction_corr": 0.115
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.0749,
+              "direction_corr": -0.258
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0101,
+              "direction_corr": 0.525
+            }
+          ]
+        },
+        "Social Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 400,
+          "drivers": [
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 3.9357,
+              "direction_corr": 0.926
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 2.6147,
+              "direction_corr": 0.728
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 1.277,
+              "direction_corr": 0.759
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 1.2408,
+              "direction_corr": 0.758
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.6157,
+              "direction_corr": 0.863
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.2384,
+              "direction_corr": -0.748
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.1969,
+              "direction_corr": 0.626
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.1849,
+              "direction_corr": 0.626
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 0.1808,
+              "direction_corr": 0.713
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.1794,
+              "direction_corr": -0.804
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.178,
+              "direction_corr": -0.179
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.1737,
+              "direction_corr": 0.762
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1446,
+              "direction_corr": -0.172
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.1273,
+              "direction_corr": -0.019
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.1205,
+              "direction_corr": 0.567
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.1195,
+              "direction_corr": -0.263
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.1157,
+              "direction_corr": -0.673
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.1051,
+              "direction_corr": 0.501
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.1,
+              "direction_corr": 0.304
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.0833,
+              "direction_corr": -0.292
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.0769,
+              "direction_corr": -0.509
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.0768,
+              "direction_corr": 0.69
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.0504,
+              "direction_corr": -0.628
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.0182,
+              "direction_corr": 0.03
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0074,
+              "direction_corr": 0.019
+            }
+          ]
+        },
+        "Governance Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 400,
+          "drivers": [
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 1.5309,
+              "direction_corr": 0.558
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 1.3428,
+              "direction_corr": 0.799
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 1.0601,
+              "direction_corr": 0.676
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 0.9771,
+              "direction_corr": 0.719
+            },
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 0.6139,
+              "direction_corr": 0.672
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.5963,
+              "direction_corr": -0.819
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.3644,
+              "direction_corr": -0.301
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.3386,
+              "direction_corr": 0.746
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.3019,
+              "direction_corr": 0.693
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.2757,
+              "direction_corr": -0.258
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 0.2596,
+              "direction_corr": 0.807
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.2553,
+              "direction_corr": 0.876
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.1913,
+              "direction_corr": 0.543
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.1829,
+              "direction_corr": 0.722
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.1659,
+              "direction_corr": 0.591
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.1567,
+              "direction_corr": 0.524
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.1281,
+              "direction_corr": 0.525
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.1264,
+              "direction_corr": 0.587
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1215,
+              "direction_corr": 0.619
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.1204,
+              "direction_corr": 0.618
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.1192,
+              "direction_corr": -0.637
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.1134,
+              "direction_corr": -0.575
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.0862,
+              "direction_corr": 0.33
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.0735,
+              "direction_corr": 0.089
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0131,
+              "direction_corr": 0.344
+            }
+          ]
+        }
+      },
+      "yearly_trends": [
+        {
+          "year": 2015,
+          "n_firms": 549,
+          "env_mean": 53.64,
+          "soc_mean": 53.94,
+          "gov_mean": 53.21,
+          "env_median": 53.13,
+          "soc_median": 52.98,
+          "gov_median": 53.67
+        },
+        {
+          "year": 2016,
+          "n_firms": 544,
+          "env_mean": 53.68,
+          "soc_mean": 54.12,
+          "gov_mean": 53.39,
+          "env_median": 53.79,
+          "soc_median": 53.03,
+          "gov_median": 54.0
+        },
+        {
+          "year": 2017,
+          "n_firms": 555,
+          "env_mean": 53.59,
+          "soc_mean": 53.77,
+          "gov_mean": 53.37,
+          "env_median": 53.21,
+          "soc_median": 52.84,
+          "gov_median": 53.53
+        },
+        {
+          "year": 2018,
+          "n_firms": 553,
+          "env_mean": 53.72,
+          "soc_mean": 53.61,
+          "gov_mean": 53.75,
+          "env_median": 52.99,
+          "soc_median": 52.75,
+          "gov_median": 54.11
+        },
+        {
+          "year": 2019,
+          "n_firms": 564,
+          "env_mean": 53.58,
+          "soc_mean": 54.09,
+          "gov_mean": 53.75,
+          "env_median": 51.62,
+          "soc_median": 52.72,
+          "gov_median": 54.08
+        },
+        {
+          "year": 2020,
+          "n_firms": 575,
+          "env_mean": 53.45,
+          "soc_mean": 54.01,
+          "gov_mean": 53.62,
+          "env_median": 51.4,
+          "soc_median": 52.39,
+          "gov_median": 54.43
+        },
+        {
+          "year": 2021,
+          "n_firms": 578,
+          "env_mean": 53.24,
+          "soc_mean": 53.47,
+          "gov_mean": 53.56,
+          "env_median": 49.05,
+          "soc_median": 51.72,
+          "gov_median": 54.5
+        },
+        {
+          "year": 2022,
+          "n_firms": 572,
+          "env_mean": 54.13,
+          "soc_mean": 53.79,
+          "gov_mean": 54.53,
+          "env_median": 52.12,
+          "soc_median": 51.86,
+          "gov_median": 55.16
+        },
+        {
+          "year": 2023,
+          "n_firms": 584,
+          "env_mean": 54.76,
+          "soc_mean": 54.12,
+          "gov_mean": 54.58,
+          "env_median": 53.81,
+          "soc_median": 52.32,
+          "gov_median": 54.48
+        },
+        {
+          "year": 2024,
+          "n_firms": 597,
+          "env_mean": 54.53,
+          "soc_mean": 54.72,
+          "gov_mean": 54.3,
+          "env_median": 53.83,
+          "soc_median": 53.63,
+          "gov_median": 54.53
+        },
+        {
+          "year": 2025,
+          "n_firms": 608,
+          "env_mean": 54.54,
+          "soc_mean": 55.14,
+          "gov_mean": 54.53,
+          "env_median": 53.11,
+          "soc_median": 54.79,
+          "gov_median": 54.89
+        }
+      ],
+      "high_corr_pairs": [
+        {
+          "feat_a": "Book_Value_Per_Share",
+          "feat_b": "Debt_to_Assets",
+          "abs_corr": 0.94
+        },
+        {
+          "feat_a": "ROA",
+          "feat_b": "Recurring_EPS",
+          "abs_corr": 0.85
+        },
+        {
+          "feat_a": "Log_Total_Assets",
+          "feat_b": "Log_Employees",
+          "abs_corr": 0.85
+        },
+        {
+          "feat_a": "Average_Seniority",
+          "feat_b": "Average_Age",
+          "abs_corr": 0.71
+        }
+      ]
+    },
+    "Biotechnology & Healthcare": {
+      "bundle_file": "rf_biotechnology_and_healthcare.joblib",
+      "sample_size": 1830,
+      "n_features": 25,
+      "valid_cols": [
+        "ROA",
+        "Gross_Margin",
+        "Book_Value_Per_Share",
+        "Sales_Per_Share",
+        "Recurring_EPS",
+        "Dividend_Yield",
+        "Tobins_Q",
+        "Current_Ratio",
+        "Debt_to_Assets",
+        "Debt_to_Equity",
+        "LT_Cap_to_Fixed_Assets",
+        "Total_Asset_Turnover",
+        "Cash_Flow_Adequacy_Ratio",
+        "Log_Total_Assets",
+        "Log_Employees",
+        "Master_PhD_Pct",
+        "Average_Seniority",
+        "Average_Age",
+        "Board_Seats",
+        "Num_Supervisors",
+        "Board_Ownership_Pct",
+        "Main_Shareholders_Pct",
+        "Board_Pledged_Pct",
+        "Dir_Liability_Ins",
+        "Indep_Interlocking"
+      ],
+      "excluded_cols": [],
+      "rf_params": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "min_samples_leaf": 3,
+        "random_state": 42
+      },
+      "applicability": {
+        "level": "Moderate",
+        "label": "Moderate Sample Coverage",
+        "note": "Moderate sector coverage; firm-level dispersion remains meaningful. Always review uncertainty bands and OOD alerts."
+      },
+      "feature_stats": {
+        "ROA": {
+          "is_binary": false,
+          "p05": -30.386,
+          "p25": -5.6625,
+          "median": 5.93,
+          "p75": 12.4325,
+          "p95": 23.028,
+          "min": -56.4311,
+          "max": 34.901,
+          "mean": 2.1727
+        },
+        "Gross_Margin": {
+          "is_binary": false,
+          "p05": 4.913,
+          "p25": 28.34,
+          "median": 41.19,
+          "p75": 56.8025,
+          "p95": 86.64,
+          "min": -75.4642,
+          "max": 100.0,
+          "mean": 38.0645
+        },
+        "Book_Value_Per_Share": {
+          "is_binary": false,
+          "p05": 4.113,
+          "p25": 10.5925,
+          "median": 16.405,
+          "p75": 27.4525,
+          "p95": 51.1235,
+          "min": 1.1278,
+          "max": 94.0441,
+          "mean": 21.2978
+        },
+        "Sales_Per_Share": {
+          "is_binary": false,
+          "p05": 0.04,
+          "p25": 2.8175,
+          "median": 12.29,
+          "p75": 26.5725,
+          "p95": 66.2235,
+          "min": 0.0,
+          "max": 139.8255,
+          "mean": 19.8416
+        },
+        "Recurring_EPS": {
+          "is_binary": false,
+          "p05": -3.6985,
+          "p25": -1.18,
+          "median": 0.51,
+          "p75": 2.4,
+          "p95": 8.4525,
+          "min": -8.1306,
+          "max": 16.8485,
+          "mean": 1.1046
+        },
+        "Dividend_Yield": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.15,
+          "p75": 3.57,
+          "p95": 5.9355,
+          "min": 0.0,
+          "max": 8.3651,
+          "mean": 1.9538
+        },
+        "Tobins_Q": {
+          "is_binary": false,
+          "p05": 0.74,
+          "p25": 1.15,
+          "median": 1.66,
+          "p75": 2.74,
+          "p95": 6.864,
+          "min": 0.4726,
+          "max": 15.2968,
+          "mean": 2.5085
+        },
+        "Current_Ratio": {
+          "is_binary": false,
+          "p05": 101.7295,
+          "p25": 177.6775,
+          "median": 284.11,
+          "p75": 602.0125,
+          "p95": 2204.9445,
+          "min": 59.7652,
+          "max": 4822.1447,
+          "mean": 609.2748
+        },
+        "Debt_to_Assets": {
+          "is_binary": false,
+          "p05": 4.4915,
+          "p25": 14.73,
+          "median": 30.09,
+          "p75": 43.805,
+          "p95": 64.5985,
+          "min": 1.8426,
+          "max": 80.2977,
+          "mean": 30.7725
+        },
+        "Debt_to_Equity": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 12.605,
+          "p75": 37.8,
+          "p95": 97.023,
+          "min": 0.0,
+          "max": 175.6414,
+          "mean": 28.1283
+        },
+        "LT_Cap_to_Fixed_Assets": {
+          "is_binary": false,
+          "p05": 122.683,
+          "p25": 181.8175,
+          "median": 297.005,
+          "p75": 792.4725,
+          "p95": 10647.8885,
+          "min": 95.5126,
+          "max": 110533.8771,
+          "mean": 5199.9145
+        },
+        "Total_Asset_Turnover": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.2,
+          "median": 0.44,
+          "p75": 0.69,
+          "p95": 1.0785,
+          "min": 0.0,
+          "max": 1.51,
+          "mean": 0.4768
+        },
+        "Cash_Flow_Adequacy_Ratio": {
+          "is_binary": false,
+          "p05": -2012.939,
+          "p25": -103.2825,
+          "median": 45.585,
+          "p75": 96.205,
+          "p95": 178.818,
+          "min": -18585.9673,
+          "max": 355.7043,
+          "mean": -998.1904
+        },
+        "Log_Total_Assets": {
+          "is_binary": false,
+          "p05": 12.66,
+          "p25": 13.5472,
+          "median": 14.2643,
+          "p75": 15.1487,
+          "p95": 16.3176,
+          "min": 11.7553,
+          "max": 16.9591,
+          "mean": 14.3561
+        },
+        "Log_Employees": {
+          "is_binary": false,
+          "p05": 3.2958,
+          "p25": 4.2485,
+          "median": 5.0039,
+          "p75": 6.0649,
+          "p95": 7.1733,
+          "min": 2.7726,
+          "max": 7.8018,
+          "mean": 5.1211
+        },
+        "Master_PhD_Pct": {
+          "is_binary": false,
+          "p05": 2.39,
+          "p25": 9.8975,
+          "median": 20.805,
+          "p75": 41.93,
+          "p95": 74.1735,
+          "min": 0.79,
+          "max": 85.4958,
+          "mean": 28.2834
+        },
+        "Average_Seniority": {
+          "is_binary": false,
+          "p05": 2.2,
+          "p25": 3.6,
+          "median": 5.065,
+          "p75": 6.9,
+          "p95": 9.9085,
+          "min": 1.6,
+          "max": 11.7892,
+          "mean": 5.4214
+        },
+        "Average_Age": {
+          "is_binary": false,
+          "p05": 32.5,
+          "p25": 36.1375,
+          "median": 38.51,
+          "p75": 40.885,
+          "p95": 44.5755,
+          "min": 29.0667,
+          "max": 47.2277,
+          "mean": 38.485
+        },
+        "Board_Seats": {
+          "is_binary": false,
+          "p05": 7.0,
+          "p25": 7.0,
+          "median": 9.0,
+          "p75": 10.0,
+          "p95": 12.0,
+          "min": 6.0,
+          "max": 13.37,
+          "mean": 8.7165
+        },
+        "Num_Supervisors": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 2.0,
+          "p95": 3.0,
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.7944
+        },
+        "Board_Ownership_Pct": {
+          "is_binary": false,
+          "p05": 8.13,
+          "p25": 14.325,
+          "median": 23.63,
+          "p75": 36.05,
+          "p95": 57.3555,
+          "min": 2.3963,
+          "max": 67.51,
+          "mean": 26.687
+        },
+        "Main_Shareholders_Pct": {
+          "is_binary": false,
+          "p05": 6.889,
+          "p25": 14.245,
+          "median": 20.385,
+          "p75": 28.6825,
+          "p95": 45.378,
+          "min": 4.6089,
+          "max": 59.1839,
+          "mean": 22.4171
+        },
+        "Board_Pledged_Pct": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 42.612,
+          "min": 0.0,
+          "max": 67.8909,
+          "mean": 6.5096
+        },
+        "Dir_Liability_Ins": {
+          "is_binary": true,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.8094
+        },
+        "Indep_Interlocking": {
+          "is_binary": true,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.8757
+        }
+      },
+      "top25_profile": {
+        "ROA": 10.865,
+        "Gross_Margin": 39.385,
+        "Book_Value_Per_Share": 25.74,
+        "Sales_Per_Share": 23.31,
+        "Recurring_EPS": 1.94,
+        "Dividend_Yield": 2.95,
+        "Tobins_Q": 1.48,
+        "Current_Ratio": 233.925,
+        "Debt_to_Assets": 33.345,
+        "Debt_to_Equity": 16.53,
+        "LT_Cap_to_Fixed_Assets": 255.755,
+        "Total_Asset_Turnover": 0.56,
+        "Cash_Flow_Adequacy_Ratio": 79.895,
+        "Log_Total_Assets": 15.0496,
+        "Log_Employees": 6.1026,
+        "Master_PhD_Pct": 17.0,
+        "Average_Seniority": 6.0,
+        "Average_Age": 38.665,
+        "Board_Seats": 9.0,
+        "Num_Supervisors": 0.0,
+        "Board_Ownership_Pct": 21.05,
+        "Main_Shareholders_Pct": 18.6,
+        "Board_Pledged_Pct": 0.0,
+        "Dir_Liability_Ins": 1,
+        "Indep_Interlocking": 1
+      },
+      "bot25_profile": {
+        "ROA": -0.985,
+        "Gross_Margin": 42.61,
+        "Book_Value_Per_Share": 10.815,
+        "Sales_Per_Share": 4.655,
+        "Recurring_EPS": -0.645,
+        "Dividend_Yield": 0.0,
+        "Tobins_Q": 1.735,
+        "Current_Ratio": 333.075,
+        "Debt_to_Assets": 29.17,
+        "Debt_to_Equity": 11.81,
+        "LT_Cap_to_Fixed_Assets": 367.035,
+        "Total_Asset_Turnover": 0.315,
+        "Cash_Flow_Adequacy_Ratio": -37.575,
+        "Log_Total_Assets": 13.679,
+        "Log_Employees": 4.4942,
+        "Master_PhD_Pct": 27.0,
+        "Average_Seniority": 4.375,
+        "Average_Age": 39.09,
+        "Board_Seats": 9.0,
+        "Num_Supervisors": 0.0,
+        "Board_Ownership_Pct": 26.405,
+        "Main_Shareholders_Pct": 21.645,
+        "Board_Pledged_Pct": 0.0,
+        "Dir_Liability_Ins": 1,
+        "Indep_Interlocking": 1
+      },
+      "metrics": {
+        "Environment Score": {
+          "r2_train": 0.8541,
+          "r2_test": 0.5808,
+          "overfit_gap": 0.2733,
+          "rmse_test": 7.781,
+          "mae_test": 5.933,
+          "mape_test": 11.1,
+          "resid_p10": -9.71,
+          "resid_p90": 10.6,
+          "n_train": 1464,
+          "n_test": 366
+        },
+        "Social Score": {
+          "r2_train": 0.8288,
+          "r2_test": 0.5106,
+          "overfit_gap": 0.3182,
+          "rmse_test": 6.85,
+          "mae_test": 5.05,
+          "mape_test": 9.53,
+          "resid_p10": -9.0,
+          "resid_p90": 8.1,
+          "n_train": 1464,
+          "n_test": 366
+        },
+        "Governance Score": {
+          "r2_train": 0.8005,
+          "r2_test": 0.5082,
+          "overfit_gap": 0.2923,
+          "rmse_test": 6.835,
+          "mae_test": 5.451,
+          "mape_test": 10.58,
+          "resid_p10": -8.99,
+          "resid_p90": 8.53,
+          "n_train": 1464,
+          "n_test": 366
+        }
+      },
+      "temporal_metrics": {
+        "Environment Score": {
+          "r2_test": 0.4349,
+          "rmse_test": 10.848,
+          "mae_test": 9.167,
+          "n_train": 1234,
+          "n_test": 596
+        },
+        "Social Score": {
+          "r2_test": 0.2881,
+          "rmse_test": 8.785,
+          "mae_test": 6.902,
+          "n_train": 1234,
+          "n_test": 596
+        },
+        "Governance Score": {
+          "r2_test": 0.3746,
+          "rmse_test": 7.87,
+          "mae_test": 6.292,
+          "n_train": 1234,
+          "n_test": 596
+        }
+      },
+      "pillar_benchmarks": {
+        "Environment Score": {
+          "mean": 54.41,
+          "std": 11.42,
+          "p05": 39.9,
+          "p10": 40.35,
+          "p25": 47.62,
+          "median": 50.78,
+          "p75": 61.92,
+          "p90": 71.34,
+          "p95": 76.82,
+          "quantiles": [
+            26.23,
+            36.36,
+            37.5,
+            38.22,
+            39.29,
+            39.9,
+            39.9,
+            39.9,
+            40.35,
+            40.35,
+            40.35,
+            42.02,
+            43.41,
+            43.42,
+            43.42,
+            43.42,
+            43.9,
+            44.45,
+            45.52,
+            45.54,
+            45.54,
+            45.54,
+            45.54,
+            46.59,
+            47.04,
+            47.62,
+            48.2,
+            48.84,
+            48.84,
+            48.84,
+            48.84,
+            48.84,
+            49.96,
+            49.96,
+            49.96,
+            49.96,
+            49.96,
+            49.97,
+            49.97,
+            49.97,
+            49.97,
+            49.97,
+            50.28,
+            50.56,
+            50.56,
+            50.56,
+            50.66,
+            50.78,
+            50.78,
+            50.78,
+            50.78,
+            51.03,
+            51.03,
+            51.03,
+            51.03,
+            51.03,
+            51.1,
+            51.1,
+            51.1,
+            51.1,
+            51.63,
+            52.38,
+            53.19,
+            53.92,
+            54.99,
+            55.8,
+            56.46,
+            57.26,
+            58.03,
+            59.0,
+            59.54,
+            60.02,
+            60.35,
+            61.21,
+            61.62,
+            61.92,
+            62.28,
+            62.68,
+            63.12,
+            63.62,
+            64.24,
+            64.68,
+            65.02,
+            65.54,
+            66.07,
+            66.81,
+            67.47,
+            68.13,
+            68.88,
+            70.37,
+            71.34,
+            72.03,
+            73.27,
+            74.55,
+            75.64,
+            76.82,
+            77.94,
+            80.35,
+            83.67,
+            87.58,
+            90.78
+          ]
+        },
+        "Social Score": {
+          "mean": 54.66,
+          "std": 8.99,
+          "p05": 41.22,
+          "p10": 44.14,
+          "p25": 47.87,
+          "median": 54.14,
+          "p75": 60.41,
+          "p90": 66.42,
+          "p95": 70.78,
+          "quantiles": [
+            29.65,
+            37.93,
+            39.19,
+            40.02,
+            40.5,
+            41.22,
+            41.83,
+            42.23,
+            42.63,
+            43.31,
+            44.14,
+            44.63,
+            44.98,
+            45.16,
+            45.52,
+            45.82,
+            46.08,
+            46.32,
+            46.57,
+            46.78,
+            46.94,
+            47.15,
+            47.34,
+            47.56,
+            47.73,
+            47.87,
+            48.03,
+            48.18,
+            48.32,
+            48.54,
+            48.74,
+            48.94,
+            49.24,
+            49.49,
+            49.75,
+            50.01,
+            50.3,
+            50.72,
+            50.94,
+            51.33,
+            51.69,
+            52.06,
+            52.37,
+            52.54,
+            52.83,
+            52.97,
+            53.28,
+            53.51,
+            53.72,
+            53.96,
+            54.14,
+            54.37,
+            54.53,
+            54.77,
+            54.99,
+            55.29,
+            55.54,
+            55.79,
+            56.03,
+            56.28,
+            56.4,
+            56.61,
+            56.76,
+            57.04,
+            57.32,
+            57.66,
+            57.98,
+            58.26,
+            58.49,
+            58.81,
+            59.04,
+            59.3,
+            59.69,
+            59.94,
+            60.14,
+            60.41,
+            60.67,
+            61.01,
+            61.44,
+            61.69,
+            61.94,
+            62.27,
+            62.62,
+            63.06,
+            63.41,
+            63.73,
+            64.15,
+            64.49,
+            65.22,
+            65.8,
+            66.42,
+            67.0,
+            67.9,
+            68.75,
+            69.85,
+            70.78,
+            71.52,
+            72.98,
+            74.94,
+            78.24,
+            89.54
+          ]
+        },
+        "Governance Score": {
+          "mean": 54.54,
+          "std": 10.04,
+          "p05": 38.78,
+          "p10": 41.29,
+          "p25": 47.46,
+          "median": 54.76,
+          "p75": 61.2,
+          "p90": 68.04,
+          "p95": 71.2,
+          "quantiles": [
+            23.64,
+            28.67,
+            32.89,
+            36.34,
+            38.01,
+            38.78,
+            39.3,
+            39.76,
+            40.36,
+            40.86,
+            41.29,
+            41.75,
+            42.4,
+            42.77,
+            43.3,
+            43.89,
+            44.22,
+            44.65,
+            45.06,
+            45.34,
+            45.8,
+            46.09,
+            46.51,
+            46.85,
+            47.21,
+            47.46,
+            47.93,
+            48.27,
+            48.58,
+            48.94,
+            49.24,
+            49.62,
+            49.91,
+            50.19,
+            50.65,
+            51.04,
+            51.27,
+            51.53,
+            51.82,
+            52.12,
+            52.45,
+            52.6,
+            52.87,
+            53.12,
+            53.27,
+            53.57,
+            53.78,
+            54.04,
+            54.34,
+            54.5,
+            54.76,
+            54.98,
+            55.27,
+            55.55,
+            55.81,
+            56.01,
+            56.28,
+            56.51,
+            56.74,
+            56.93,
+            57.15,
+            57.47,
+            57.62,
+            57.81,
+            58.15,
+            58.46,
+            58.78,
+            59.05,
+            59.28,
+            59.54,
+            59.74,
+            59.99,
+            60.32,
+            60.56,
+            60.85,
+            61.2,
+            61.56,
+            61.91,
+            62.2,
+            62.48,
+            63.01,
+            63.4,
+            63.83,
+            64.39,
+            64.95,
+            65.52,
+            65.97,
+            66.2,
+            66.88,
+            67.51,
+            68.04,
+            68.61,
+            68.91,
+            69.37,
+            70.45,
+            71.2,
+            72.01,
+            73.23,
+            74.38,
+            75.74,
+            79.94
+          ]
+        }
+      },
+      "global_shap": {
+        "Environment Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 366,
+          "drivers": [
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 3.411,
+              "direction_corr": 0.707
+            },
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 1.7882,
+              "direction_corr": 0.857
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 1.2177,
+              "direction_corr": 0.687
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 1.1781,
+              "direction_corr": 0.41
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.8494,
+              "direction_corr": 0.712
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.6768,
+              "direction_corr": 0.745
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.5736,
+              "direction_corr": 0.505
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.4859,
+              "direction_corr": -0.664
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.3443,
+              "direction_corr": -0.605
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.2317,
+              "direction_corr": -0.095
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 0.2131,
+              "direction_corr": 0.593
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.2042,
+              "direction_corr": -0.248
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.2023,
+              "direction_corr": 0.058
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.1979,
+              "direction_corr": 0.223
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.177,
+              "direction_corr": -0.423
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.1708,
+              "direction_corr": 0.558
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.1601,
+              "direction_corr": -0.575
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.1515,
+              "direction_corr": 0.12
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.1347,
+              "direction_corr": -0.039
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.1207,
+              "direction_corr": 0.371
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.105,
+              "direction_corr": 0.277
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.1044,
+              "direction_corr": -0.798
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.0972,
+              "direction_corr": 0.381
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.0427,
+              "direction_corr": 0.121
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.02,
+              "direction_corr": -0.591
+            }
+          ]
+        },
+        "Social Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 366,
+          "drivers": [
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 1.434,
+              "direction_corr": 0.841
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 1.146,
+              "direction_corr": 0.735
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 0.8141,
+              "direction_corr": 0.36
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.7214,
+              "direction_corr": -0.407
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.7021,
+              "direction_corr": 0.802
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.6764,
+              "direction_corr": -0.872
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.5884,
+              "direction_corr": 0.497
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.519,
+              "direction_corr": -0.924
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.3954,
+              "direction_corr": 0.777
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.3791,
+              "direction_corr": 0.778
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.2286,
+              "direction_corr": 0.238
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.194,
+              "direction_corr": 0.689
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.1859,
+              "direction_corr": 0.694
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1627,
+              "direction_corr": 0.241
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.161,
+              "direction_corr": -0.716
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.1415,
+              "direction_corr": 0.56
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.1362,
+              "direction_corr": -0.434
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.1341,
+              "direction_corr": 0.08
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.1209,
+              "direction_corr": 0.269
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.1151,
+              "direction_corr": 0.505
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 0.0659,
+              "direction_corr": -0.408
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.0544,
+              "direction_corr": -0.464
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.0513,
+              "direction_corr": 0.449
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0451,
+              "direction_corr": -0.767
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.0104,
+              "direction_corr": 0.595
+            }
+          ]
+        },
+        "Governance Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 366,
+          "drivers": [
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 2.8088,
+              "direction_corr": 0.781
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.803,
+              "direction_corr": 0.637
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 0.6821,
+              "direction_corr": 0.848
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.6765,
+              "direction_corr": -0.872
+            },
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 0.5016,
+              "direction_corr": 0.808
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.4433,
+              "direction_corr": -0.197
+            },
+            {
+              "feature": "LT_Cap_to_Fixed_Assets",
+              "mean_abs_shap": 0.3626,
+              "direction_corr": -0.131
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.3316,
+              "direction_corr": -0.152
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.2959,
+              "direction_corr": 0.089
+            },
+            {
+              "feature": "Debt_to_Equity",
+              "mean_abs_shap": 0.2937,
+              "direction_corr": -0.848
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.2891,
+              "direction_corr": -0.846
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.273,
+              "direction_corr": 0.554
+            },
+            {
+              "feature": "Gross_Margin",
+              "mean_abs_shap": 0.2189,
+              "direction_corr": -0.676
+            },
+            {
+              "feature": "Total_Asset_Turnover",
+              "mean_abs_shap": 0.2174,
+              "direction_corr": 0.71
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.2053,
+              "direction_corr": 0.796
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 0.2043,
+              "direction_corr": 0.35
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.2033,
+              "direction_corr": -0.497
+            },
+            {
+              "feature": "Current_Ratio",
+              "mean_abs_shap": 0.1797,
+              "direction_corr": 0.573
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.1577,
+              "direction_corr": -0.692
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1069,
+              "direction_corr": 0.365
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.091,
+              "direction_corr": 0.466
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.0823,
+              "direction_corr": 0.668
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.0727,
+              "direction_corr": -0.759
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.049,
+              "direction_corr": 0.893
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0199,
+              "direction_corr": 0.784
+            }
+          ]
+        }
+      },
+      "yearly_trends": [
+        {
+          "year": 2015,
+          "n_firms": 123,
+          "env_mean": 53.54,
+          "soc_mean": 54.52,
+          "gov_mean": 53.65,
+          "env_median": 50.56,
+          "soc_median": 54.49,
+          "gov_median": 53.57
+        },
+        {
+          "year": 2016,
+          "n_firms": 131,
+          "env_mean": 53.82,
+          "soc_mean": 54.28,
+          "gov_mean": 54.19,
+          "env_median": 51.1,
+          "soc_median": 54.58,
+          "gov_median": 54.73
+        },
+        {
+          "year": 2017,
+          "n_firms": 145,
+          "env_mean": 53.75,
+          "soc_mean": 55.4,
+          "gov_mean": 54.39,
+          "env_median": 51.03,
+          "soc_median": 55.77,
+          "gov_median": 55.01
+        },
+        {
+          "year": 2018,
+          "n_firms": 150,
+          "env_mean": 53.69,
+          "soc_mean": 54.96,
+          "gov_mean": 54.6,
+          "env_median": 50.78,
+          "soc_median": 55.39,
+          "gov_median": 54.98
+        },
+        {
+          "year": 2019,
+          "n_firms": 161,
+          "env_mean": 53.61,
+          "soc_mean": 53.57,
+          "gov_mean": 54.26,
+          "env_median": 49.96,
+          "soc_median": 52.84,
+          "gov_median": 54.03
+        },
+        {
+          "year": 2020,
+          "n_firms": 167,
+          "env_mean": 53.52,
+          "soc_mean": 53.84,
+          "gov_mean": 54.26,
+          "env_median": 49.97,
+          "soc_median": 53.01,
+          "gov_median": 54.13
+        },
+        {
+          "year": 2021,
+          "n_firms": 174,
+          "env_mean": 54.15,
+          "soc_mean": 52.94,
+          "gov_mean": 54.45,
+          "env_median": 48.84,
+          "soc_median": 52.34,
+          "gov_median": 54.84
+        },
+        {
+          "year": 2022,
+          "n_firms": 183,
+          "env_mean": 54.48,
+          "soc_mean": 54.0,
+          "gov_mean": 55.08,
+          "env_median": 45.54,
+          "soc_median": 53.72,
+          "gov_median": 55.98
+        },
+        {
+          "year": 2023,
+          "n_firms": 193,
+          "env_mean": 55.33,
+          "soc_mean": 55.42,
+          "gov_mean": 55.06,
+          "env_median": 53.42,
+          "soc_median": 54.3,
+          "gov_median": 56.01
+        },
+        {
+          "year": 2024,
+          "n_firms": 200,
+          "env_mean": 55.59,
+          "soc_mean": 55.63,
+          "gov_mean": 54.85,
+          "env_median": 55.48,
+          "soc_median": 54.85,
+          "gov_median": 54.27
+        },
+        {
+          "year": 2025,
+          "n_firms": 203,
+          "env_mean": 55.85,
+          "soc_mean": 56.14,
+          "gov_mean": 54.58,
+          "env_median": 55.21,
+          "soc_median": 55.12,
+          "gov_median": 54.88
+        }
+      ],
+      "high_corr_pairs": [
+        {
+          "feat_a": "Log_Total_Assets",
+          "feat_b": "Log_Employees",
+          "abs_corr": 0.72
+        },
+        {
+          "feat_a": "ROA",
+          "feat_b": "Recurring_EPS",
+          "abs_corr": 0.71
+        },
+        {
+          "feat_a": "Book_Value_Per_Share",
+          "feat_b": "Recurring_EPS",
+          "abs_corr": 0.69
+        },
+        {
+          "feat_a": "Sales_Per_Share",
+          "feat_b": "Total_Asset_Turnover",
+          "abs_corr": 0.68
+        },
+        {
+          "feat_a": "Sales_Per_Share",
+          "feat_b": "Recurring_EPS",
+          "abs_corr": 0.66
+        },
+        {
+          "feat_a": "Book_Value_Per_Share",
+          "feat_b": "Sales_Per_Share",
+          "abs_corr": 0.65
+        }
+      ]
+    },
+    "Financial Services": {
+      "bundle_file": "rf_financial_services.joblib",
+      "sample_size": 500,
+      "n_features": 20,
+      "valid_cols": [
+        "ROA",
+        "Book_Value_Per_Share",
+        "Sales_Per_Share",
+        "Recurring_EPS",
+        "Dividend_Yield",
+        "Tobins_Q",
+        "Debt_to_Assets",
+        "Cash_Flow_Adequacy_Ratio",
+        "Log_Total_Assets",
+        "Log_Employees",
+        "Master_PhD_Pct",
+        "Average_Seniority",
+        "Average_Age",
+        "Board_Seats",
+        "Num_Supervisors",
+        "Board_Ownership_Pct",
+        "Main_Shareholders_Pct",
+        "Board_Pledged_Pct",
+        "Dir_Liability_Ins",
+        "Indep_Interlocking"
+      ],
+      "excluded_cols": [
+        "Gross_Margin",
+        "Current_Ratio",
+        "Debt_to_Equity",
+        "LT_Cap_to_Fixed_Assets",
+        "Total_Asset_Turnover"
+      ],
+      "rf_params": {
+        "n_estimators": 200,
+        "max_depth": 6,
+        "min_samples_leaf": 5,
+        "random_state": 42
+      },
+      "applicability": {
+        "level": "Exploratory",
+        "label": "Limited Sample / Exploratory",
+        "note": "Smaller sample size and/or fewer applicable accounting ratios. Interpret outputs cautiously alongside domain judgment."
+      },
+      "feature_stats": {
+        "ROA": {
+          "is_binary": false,
+          "p05": 0.088,
+          "p25": 0.66,
+          "median": 0.95,
+          "p75": 2.4475,
+          "p95": 8.4585,
+          "min": -3.3565,
+          "max": 16.8047,
+          "mean": 2.1055
+        },
+        "Book_Value_Per_Share": {
+          "is_binary": false,
+          "p05": 11.1695,
+          "p25": 13.8,
+          "median": 16.65,
+          "p75": 22.6425,
+          "p95": 40.9285,
+          "min": 9.2366,
+          "max": 55.5029,
+          "mean": 20.2078
+        },
+        "Sales_Per_Share": {
+          "is_binary": false,
+          "p05": 1.397,
+          "p25": 3.2075,
+          "median": 4.49,
+          "p75": 13.47,
+          "p95": 46.8035,
+          "min": 0.4368,
+          "max": 104.4702,
+          "mean": 12.7642
+        },
+        "Recurring_EPS": {
+          "is_binary": false,
+          "p05": -0.035,
+          "p25": 0.76,
+          "median": 1.305,
+          "p75": 2.205,
+          "p95": 5.1905,
+          "min": -1.0681,
+          "max": 8.5468,
+          "mean": 1.7629
+        },
+        "Dividend_Yield": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 3.36,
+          "median": 4.94,
+          "p75": 6.5525,
+          "p95": 8.651,
+          "min": 0.0,
+          "max": 10.332,
+          "mean": 4.7669
+        },
+        "Tobins_Q": {
+          "is_binary": false,
+          "p05": 0.05,
+          "p25": 0.09,
+          "median": 0.13,
+          "p75": 0.28,
+          "p95": 0.76,
+          "min": 0.02,
+          "max": 1.6711,
+          "mean": 0.2463
+        },
+        "Debt_to_Assets": {
+          "is_binary": false,
+          "p05": 28.264,
+          "p25": 69.3775,
+          "median": 90.315,
+          "p75": 93.2875,
+          "p95": 95.213,
+          "min": 18.618,
+          "max": 96.7133,
+          "mean": 79.2447
+        },
+        "Cash_Flow_Adequacy_Ratio": {
+          "is_binary": false,
+          "p05": -502.656,
+          "p25": 42.4225,
+          "median": 144.905,
+          "p75": 353.9375,
+          "p95": 1947.999,
+          "min": -1003.2505,
+          "max": 6817.1774,
+          "mean": 405.7126
+        },
+        "Log_Total_Assets": {
+          "is_binary": false,
+          "p05": 14.8412,
+          "p25": 17.339,
+          "median": 19.8853,
+          "p75": 21.6056,
+          "p95": 22.6116,
+          "min": 13.5413,
+          "max": 23.1742,
+          "mean": 19.3973
+        },
+        "Log_Employees": {
+          "is_binary": false,
+          "p05": 4.5539,
+          "p25": 6.0879,
+          "median": 7.5197,
+          "p75": 9.0747,
+          "p95": 10.0472,
+          "min": 3.9697,
+          "max": 10.7351,
+          "mean": 7.506
+        },
+        "Master_PhD_Pct": {
+          "is_binary": false,
+          "p05": 4.817,
+          "p25": 10.375,
+          "median": 15.81,
+          "p75": 21.215,
+          "p95": 34.023,
+          "min": 2.5268,
+          "max": 53.7966,
+          "mean": 16.7498
+        },
+        "Average_Seniority": {
+          "is_binary": false,
+          "p05": 4.749,
+          "p25": 8.5,
+          "median": 10.88,
+          "p75": 13.6425,
+          "p95": 17.525,
+          "min": 4.068,
+          "max": 19.062,
+          "mean": 11.1053
+        },
+        "Average_Age": {
+          "is_binary": false,
+          "p05": 37.3595,
+          "p25": 39.455,
+          "median": 42.1,
+          "p75": 44.17,
+          "p95": 47.304,
+          "min": 33.092,
+          "max": 50.8001,
+          "mean": 41.944
+        },
+        "Board_Seats": {
+          "is_binary": false,
+          "p05": 7.0,
+          "p25": 8.0,
+          "median": 11.0,
+          "p75": 13.0,
+          "p95": 16.1,
+          "min": 6.0,
+          "max": 19.0,
+          "mean": 10.9825
+        },
+        "Num_Supervisors": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.08
+        },
+        "Board_Ownership_Pct": {
+          "is_binary": false,
+          "p05": 1.694,
+          "p25": 6.3575,
+          "median": 20.565,
+          "p75": 28.47,
+          "p95": 70.55,
+          "min": 1.0892,
+          "max": 100.0,
+          "mean": 24.7885
+        },
+        "Main_Shareholders_Pct": {
+          "is_binary": false,
+          "p05": 5.073,
+          "p25": 15.86,
+          "median": 21.715,
+          "p75": 34.51,
+          "p95": 51.85,
+          "min": 0.0,
+          "max": 79.4,
+          "mean": 25.7904
+        },
+        "Board_Pledged_Pct": {
+          "is_binary": false,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 13.335,
+          "p95": 61.55,
+          "min": 0.0,
+          "max": 92.34,
+          "mean": 10.3818
+        },
+        "Dir_Liability_Ins": {
+          "is_binary": true,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.84
+        },
+        "Indep_Interlocking": {
+          "is_binary": true,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.7825
+        }
+      },
+      "top25_profile": {
+        "ROA": 0.77,
+        "Book_Value_Per_Share": 16.6,
+        "Sales_Per_Share": 4.48,
+        "Recurring_EPS": 1.52,
+        "Dividend_Yield": 5.015,
+        "Tobins_Q": 0.11,
+        "Debt_to_Assets": 93.125,
+        "Cash_Flow_Adequacy_Ratio": 168.115,
+        "Log_Total_Assets": 21.8136,
+        "Log_Employees": 9.1352,
+        "Master_PhD_Pct": 20.765,
+        "Average_Seniority": 12.08,
+        "Average_Age": 42.46,
+        "Board_Seats": 13.0,
+        "Num_Supervisors": 0.0,
+        "Board_Ownership_Pct": 20.565,
+        "Main_Shareholders_Pct": 18.125,
+        "Board_Pledged_Pct": 0.0,
+        "Dir_Liability_Ins": 1,
+        "Indep_Interlocking": 1
+      },
+      "bot25_profile": {
+        "ROA": 1.255,
+        "Book_Value_Per_Share": 15.095,
+        "Sales_Per_Share": 3.28,
+        "Recurring_EPS": 0.76,
+        "Dividend_Yield": 3.715,
+        "Tobins_Q": 0.305,
+        "Debt_to_Assets": 65.04,
+        "Cash_Flow_Adequacy_Ratio": 134.52,
+        "Log_Total_Assets": 16.5602,
+        "Log_Employees": 6.1516,
+        "Master_PhD_Pct": 12.68,
+        "Average_Seniority": 10.79,
+        "Average_Age": 43.0,
+        "Board_Seats": 9.0,
+        "Num_Supervisors": 0.0,
+        "Board_Ownership_Pct": 21.89,
+        "Main_Shareholders_Pct": 25.26,
+        "Board_Pledged_Pct": 0.0,
+        "Dir_Liability_Ins": 1,
+        "Indep_Interlocking": 1
+      },
+      "metrics": {
+        "Environment Score": {
+          "r2_train": 0.8332,
+          "r2_test": 0.63,
+          "overfit_gap": 0.2032,
+          "rmse_test": 9.343,
+          "mae_test": 7.355,
+          "mape_test": 14.63,
+          "resid_p10": -13.62,
+          "resid_p90": 9.47,
+          "n_train": 400,
+          "n_test": 100
+        },
+        "Social Score": {
+          "r2_train": 0.8512,
+          "r2_test": 0.7018,
+          "overfit_gap": 0.1494,
+          "rmse_test": 8.252,
+          "mae_test": 6.642,
+          "mape_test": 12.28,
+          "resid_p10": -9.68,
+          "resid_p90": 11.52,
+          "n_train": 400,
+          "n_test": 100
+        },
+        "Governance Score": {
+          "r2_train": 0.7498,
+          "r2_test": 0.5047,
+          "overfit_gap": 0.2451,
+          "rmse_test": 6.11,
+          "mae_test": 4.719,
+          "mape_test": 9.05,
+          "resid_p10": -7.36,
+          "resid_p90": 6.15,
+          "n_train": 400,
+          "n_test": 100
+        }
+      },
+      "temporal_metrics": {
+        "Environment Score": {
+          "r2_test": 0.6145,
+          "rmse_test": 10.863,
+          "mae_test": 8.771,
+          "n_train": 356,
+          "n_test": 144
+        },
+        "Social Score": {
+          "r2_test": 0.636,
+          "rmse_test": 10.111,
+          "mae_test": 8.323,
+          "n_train": 356,
+          "n_test": 144
+        },
+        "Governance Score": {
+          "r2_test": 0.2528,
+          "rmse_test": 7.514,
+          "mae_test": 5.887,
+          "n_train": 356,
+          "n_test": 144
+        }
+      },
+      "pillar_benchmarks": {
+        "Environment Score": {
+          "mean": 60.37,
+          "std": 15.61,
+          "p05": 33.17,
+          "p10": 36.02,
+          "p25": 47.8,
+          "median": 62.47,
+          "p75": 72.75,
+          "p90": 80.67,
+          "p95": 82.84,
+          "quantiles": [
+            23.47,
+            30.09,
+            31.22,
+            32.19,
+            32.62,
+            33.17,
+            33.8,
+            34.2,
+            34.88,
+            35.56,
+            36.02,
+            36.81,
+            37.97,
+            39.37,
+            39.94,
+            41.35,
+            42.33,
+            42.67,
+            43.5,
+            44.72,
+            44.92,
+            45.4,
+            45.9,
+            46.96,
+            47.08,
+            47.8,
+            48.0,
+            48.34,
+            50.47,
+            51.11,
+            51.75,
+            52.8,
+            53.66,
+            53.82,
+            54.3,
+            55.06,
+            55.93,
+            56.32,
+            57.12,
+            58.37,
+            58.65,
+            59.1,
+            59.34,
+            59.79,
+            60.03,
+            60.4,
+            60.88,
+            61.24,
+            61.67,
+            62.17,
+            62.47,
+            62.91,
+            63.34,
+            63.71,
+            63.9,
+            64.07,
+            64.51,
+            64.73,
+            65.48,
+            65.61,
+            65.8,
+            66.2,
+            66.89,
+            67.29,
+            67.43,
+            68.0,
+            68.3,
+            68.89,
+            69.31,
+            70.06,
+            70.55,
+            70.83,
+            71.33,
+            71.54,
+            72.16,
+            72.75,
+            73.13,
+            73.81,
+            74.32,
+            74.66,
+            75.33,
+            75.85,
+            76.2,
+            76.97,
+            77.16,
+            77.49,
+            77.91,
+            78.35,
+            78.97,
+            79.97,
+            80.67,
+            80.85,
+            81.36,
+            81.8,
+            82.08,
+            82.84,
+            84.15,
+            84.73,
+            85.5,
+            87.54,
+            90.26
+          ]
+        },
+        "Social Score": {
+          "mean": 59.64,
+          "std": 14.52,
+          "p05": 36.2,
+          "p10": 39.78,
+          "p25": 47.29,
+          "median": 60.35,
+          "p75": 71.55,
+          "p90": 78.63,
+          "p95": 82.13,
+          "quantiles": [
+            27.92,
+            30.94,
+            31.57,
+            33.82,
+            35.37,
+            36.2,
+            37.08,
+            38.01,
+            39.02,
+            39.3,
+            39.78,
+            40.41,
+            41.18,
+            41.65,
+            42.05,
+            42.6,
+            42.72,
+            43.18,
+            44.13,
+            44.82,
+            45.08,
+            45.46,
+            46.07,
+            46.58,
+            46.92,
+            47.29,
+            47.6,
+            47.79,
+            48.31,
+            49.05,
+            49.97,
+            50.54,
+            51.19,
+            52.33,
+            53.06,
+            53.71,
+            53.92,
+            54.32,
+            54.82,
+            55.4,
+            55.7,
+            56.24,
+            56.79,
+            57.26,
+            57.44,
+            58.35,
+            58.67,
+            58.97,
+            59.55,
+            59.92,
+            60.35,
+            61.23,
+            61.62,
+            62.08,
+            62.34,
+            62.66,
+            63.22,
+            63.75,
+            63.97,
+            64.36,
+            64.71,
+            65.08,
+            65.46,
+            65.93,
+            66.5,
+            67.26,
+            67.92,
+            68.17,
+            68.65,
+            69.46,
+            70.03,
+            70.24,
+            70.5,
+            70.86,
+            71.07,
+            71.55,
+            71.94,
+            72.31,
+            72.5,
+            73.09,
+            73.62,
+            73.84,
+            74.15,
+            74.54,
+            75.08,
+            75.39,
+            75.94,
+            76.42,
+            77.23,
+            77.8,
+            78.63,
+            79.07,
+            80.5,
+            81.25,
+            81.57,
+            82.13,
+            82.7,
+            82.97,
+            84.31,
+            86.79,
+            91.11
+          ]
+        },
+        "Governance Score": {
+          "mean": 57.39,
+          "std": 8.94,
+          "p05": 40.47,
+          "p10": 45.4,
+          "p25": 51.7,
+          "median": 57.83,
+          "p75": 64.21,
+          "p90": 68.32,
+          "p95": 71.51,
+          "quantiles": [
+            30.48,
+            35.48,
+            36.9,
+            38.34,
+            39.18,
+            40.47,
+            41.42,
+            42.97,
+            44.1,
+            44.93,
+            45.4,
+            46.12,
+            46.61,
+            46.93,
+            48.0,
+            48.48,
+            48.85,
+            49.1,
+            49.46,
+            49.67,
+            50.18,
+            50.57,
+            50.86,
+            51.14,
+            51.43,
+            51.7,
+            52.1,
+            52.78,
+            53.06,
+            53.3,
+            53.6,
+            53.74,
+            54.07,
+            54.35,
+            54.43,
+            54.65,
+            54.84,
+            55.18,
+            55.39,
+            55.63,
+            55.83,
+            56.03,
+            56.26,
+            56.5,
+            56.84,
+            57.12,
+            57.18,
+            57.45,
+            57.6,
+            57.75,
+            57.83,
+            57.94,
+            58.07,
+            58.23,
+            58.41,
+            58.54,
+            58.63,
+            58.92,
+            59.24,
+            59.37,
+            59.57,
+            60.13,
+            60.23,
+            60.4,
+            60.68,
+            60.87,
+            60.99,
+            61.33,
+            61.86,
+            62.14,
+            62.44,
+            62.79,
+            63.06,
+            63.47,
+            63.78,
+            64.21,
+            64.46,
+            64.64,
+            64.94,
+            65.24,
+            65.55,
+            65.7,
+            65.84,
+            66.25,
+            66.64,
+            67.14,
+            67.31,
+            67.61,
+            67.92,
+            68.16,
+            68.32,
+            69.08,
+            69.55,
+            70.17,
+            70.83,
+            71.51,
+            72.06,
+            72.56,
+            73.01,
+            73.93,
+            76.73
+          ]
+        }
+      },
+      "global_shap": {
+        "Environment Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 100,
+          "drivers": [
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 7.3342,
+              "direction_corr": 0.94
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 2.4944,
+              "direction_corr": 0.503
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 2.0225,
+              "direction_corr": 0.748
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.8228,
+              "direction_corr": 0.571
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.7009,
+              "direction_corr": 0.578
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 0.5853,
+              "direction_corr": 0.616
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.5779,
+              "direction_corr": -0.875
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.3185,
+              "direction_corr": -0.155
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.2924,
+              "direction_corr": -0.808
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.2844,
+              "direction_corr": -0.446
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.2204,
+              "direction_corr": 0.56
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.2068,
+              "direction_corr": 0.67
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.1978,
+              "direction_corr": 0.753
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.1612,
+              "direction_corr": -0.039
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.1142,
+              "direction_corr": -0.334
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.0988,
+              "direction_corr": 0.351
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0889,
+              "direction_corr": 0.869
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.0797,
+              "direction_corr": -0.581
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.0166,
+              "direction_corr": 0.513
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.002,
+              "direction_corr": -0.809
+            }
+          ]
+        },
+        "Social Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 100,
+          "drivers": [
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 7.2193,
+              "direction_corr": 0.869
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 2.734,
+              "direction_corr": 0.72
+            },
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 0.7486,
+              "direction_corr": -0.663
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.5944,
+              "direction_corr": 0.492
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.5857,
+              "direction_corr": 0.112
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.4378,
+              "direction_corr": -0.042
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.3805,
+              "direction_corr": 0.615
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.3579,
+              "direction_corr": -0.133
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.3544,
+              "direction_corr": 0.698
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.329,
+              "direction_corr": 0.197
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.3197,
+              "direction_corr": -0.778
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 0.2997,
+              "direction_corr": 0.766
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.2278,
+              "direction_corr": 0.369
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.1927,
+              "direction_corr": -0.373
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.1752,
+              "direction_corr": -0.027
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.1537,
+              "direction_corr": 0.779
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.1148,
+              "direction_corr": 0.109
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.1012,
+              "direction_corr": 0.157
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0316,
+              "direction_corr": 0.579
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.0022,
+              "direction_corr": 0.729
+            }
+          ]
+        },
+        "Governance Score": {
+          "method": "Exact TreeSHAP (Out-of-Sample Test Set)",
+          "sample_n": 100,
+          "drivers": [
+            {
+              "feature": "Board_Ownership_Pct",
+              "mean_abs_shap": 2.1311,
+              "direction_corr": 0.322
+            },
+            {
+              "feature": "Log_Employees",
+              "mean_abs_shap": 1.3826,
+              "direction_corr": 0.798
+            },
+            {
+              "feature": "Book_Value_Per_Share",
+              "mean_abs_shap": 0.6128,
+              "direction_corr": 0.331
+            },
+            {
+              "feature": "Tobins_Q",
+              "mean_abs_shap": 0.5995,
+              "direction_corr": 0.252
+            },
+            {
+              "feature": "Sales_Per_Share",
+              "mean_abs_shap": 0.5728,
+              "direction_corr": -0.757
+            },
+            {
+              "feature": "Board_Pledged_Pct",
+              "mean_abs_shap": 0.5557,
+              "direction_corr": -0.906
+            },
+            {
+              "feature": "Main_Shareholders_Pct",
+              "mean_abs_shap": 0.5219,
+              "direction_corr": 0.674
+            },
+            {
+              "feature": "Dividend_Yield",
+              "mean_abs_shap": 0.381,
+              "direction_corr": 0.639
+            },
+            {
+              "feature": "Log_Total_Assets",
+              "mean_abs_shap": 0.3514,
+              "direction_corr": 0.808
+            },
+            {
+              "feature": "Board_Seats",
+              "mean_abs_shap": 0.257,
+              "direction_corr": -0.797
+            },
+            {
+              "feature": "Master_PhD_Pct",
+              "mean_abs_shap": 0.2438,
+              "direction_corr": 0.691
+            },
+            {
+              "feature": "Average_Seniority",
+              "mean_abs_shap": 0.1716,
+              "direction_corr": 0.365
+            },
+            {
+              "feature": "ROA",
+              "mean_abs_shap": 0.1528,
+              "direction_corr": 0.188
+            },
+            {
+              "feature": "Cash_Flow_Adequacy_Ratio",
+              "mean_abs_shap": 0.1309,
+              "direction_corr": -0.452
+            },
+            {
+              "feature": "Debt_to_Assets",
+              "mean_abs_shap": 0.096,
+              "direction_corr": -0.192
+            },
+            {
+              "feature": "Dir_Liability_Ins",
+              "mean_abs_shap": 0.0946,
+              "direction_corr": 0.786
+            },
+            {
+              "feature": "Recurring_EPS",
+              "mean_abs_shap": 0.0813,
+              "direction_corr": 0.31
+            },
+            {
+              "feature": "Average_Age",
+              "mean_abs_shap": 0.071,
+              "direction_corr": -0.075
+            },
+            {
+              "feature": "Indep_Interlocking",
+              "mean_abs_shap": 0.0413,
+              "direction_corr": 0.939
+            },
+            {
+              "feature": "Num_Supervisors",
+              "mean_abs_shap": 0.0,
+              "direction_corr": 0.0
+            }
+          ]
+        }
+      },
+      "yearly_trends": [
+        {
+          "year": 2015,
+          "n_firms": 39,
+          "env_mean": 57.19,
+          "soc_mean": 56.97,
+          "gov_mean": 57.04,
+          "env_median": 60.7,
+          "soc_median": 56.15,
+          "gov_median": 58.22
+        },
+        {
+          "year": 2016,
+          "n_firms": 39,
+          "env_mean": 55.17,
+          "soc_mean": 56.76,
+          "gov_mean": 56.95,
+          "env_median": 56.46,
+          "soc_median": 53.94,
+          "gov_median": 58.01
+        },
+        {
+          "year": 2017,
+          "n_firms": 48,
+          "env_mean": 58.47,
+          "soc_mean": 58.58,
+          "gov_mean": 55.23,
+          "env_median": 59.5,
+          "soc_median": 60.24,
+          "gov_median": 56.84
+        },
+        {
+          "year": 2018,
+          "n_firms": 45,
+          "env_mean": 59.43,
+          "soc_mean": 59.3,
+          "gov_mean": 56.47,
+          "env_median": 62.03,
+          "soc_median": 60.34,
+          "gov_median": 57.55
+        },
+        {
+          "year": 2019,
+          "n_firms": 45,
+          "env_mean": 59.84,
+          "soc_mean": 59.7,
+          "gov_mean": 57.34,
+          "env_median": 60.84,
+          "soc_median": 61.92,
+          "gov_median": 58.37
+        },
+        {
+          "year": 2020,
+          "n_firms": 47,
+          "env_mean": 61.14,
+          "soc_mean": 60.52,
+          "gov_mean": 56.93,
+          "env_median": 62.91,
+          "soc_median": 63.12,
+          "gov_median": 56.0
+        },
+        {
+          "year": 2021,
+          "n_firms": 47,
+          "env_mean": 59.46,
+          "soc_mean": 59.43,
+          "gov_mean": 56.1,
+          "env_median": 61.42,
+          "soc_median": 62.21,
+          "gov_median": 57.1
+        },
+        {
+          "year": 2022,
+          "n_firms": 46,
+          "env_mean": 63.26,
+          "soc_mean": 61.31,
+          "gov_mean": 60.02,
+          "env_median": 69.27,
+          "soc_median": 63.41,
+          "gov_median": 58.53
+        },
+        {
+          "year": 2023,
+          "n_firms": 48,
+          "env_mean": 63.42,
+          "soc_mean": 61.07,
+          "gov_mean": 59.04,
+          "env_median": 67.25,
+          "soc_median": 63.2,
+          "gov_median": 58.38
+        },
+        {
+          "year": 2024,
+          "n_firms": 49,
+          "env_mean": 62.41,
+          "soc_mean": 59.17,
+          "gov_mean": 57.73,
+          "env_median": 67.45,
+          "soc_median": 58.01,
+          "gov_median": 57.82
+        },
+        {
+          "year": 2025,
+          "n_firms": 47,
+          "env_mean": 62.74,
+          "soc_mean": 62.31,
+          "gov_mean": 58.32,
+          "env_median": 66.4,
+          "soc_median": 65.79,
+          "gov_median": 60.21
+        }
+      ],
+      "high_corr_pairs": [
+        {
+          "feat_a": "Debt_to_Assets",
+          "feat_b": "Log_Total_Assets",
+          "abs_corr": 0.87
+        },
+        {
+          "feat_a": "Log_Total_Assets",
+          "feat_b": "Log_Employees",
+          "abs_corr": 0.86
+        },
+        {
+          "feat_a": "Book_Value_Per_Share",
+          "feat_b": "Recurring_EPS",
+          "abs_corr": 0.81
+        },
+        {
+          "feat_a": "Tobins_Q",
+          "feat_b": "Debt_to_Assets",
+          "abs_corr": 0.76
+        },
+        {
+          "feat_a": "Debt_to_Assets",
+          "feat_b": "Log_Employees",
+          "abs_corr": 0.72
+        },
+        {
+          "feat_a": "Tobins_Q",
+          "feat_b": "Log_Total_Assets",
+          "abs_corr": 0.71
+        }
+      ]
+    }
+  }
+}
